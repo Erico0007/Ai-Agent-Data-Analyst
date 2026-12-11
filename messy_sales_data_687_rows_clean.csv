@@ -1,0 +1,663 @@
+﻿GLOBAL RETAIL SALES EXPORT - CONFIDENTIAL,Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6,Unnamed: 7,Unnamed: 8,Unnamed: 9,Unnamed: 10,Unnamed: 11,Unnamed: 12
+Generated: 2026-12-11 | Source: Legacy ERP v2.4 (Unverified),,,,,,,,,,,,
+Order_ID,Order Date,Customer Name,customer_email,Product,Category,Qty,Unit Price ($),Discount,Total_Revenue,Region,Order Status,Sales_Rep
+ORD-10101,2026-02-10,Laura Thomas,laura.thomas@example.com,Bluetooth Speaker,audio,7,TBD,0.15,0,,Cancelled,Diana Prince
+ORD-10211,02/02/2026,Carlos Garcia,carlos.garcia@example.com,Webcam HD,ELECTRONICS,14,59.99,0.05,965.84,Latin America,COMPLETED,Evan Wright
+ORD-10463,2025-10-28,Emily Harris,emily.harris@example.com,Mechanical Keyboard,Electronics,14,89.5,10,1253,Europe,completed,Alice Johnson
+ORD-10049,11/17/2025,Emily Brown,,mechanical keyboard,ELECTRONICS,13,89.5,0.2,1338.02,Asia-Pacific,Refunded,Fiona Gallagher
+ORD-10625,2025-11-14,JOHN HARRIS,john.harris_at_example.com,Wireles Mouse,Electronics,9999,29.99,5%,344850.51,APAC,Refunded,"Davis, Charlie"
+ORD-10319,2025-09-21,jane white,jane.white@example.com,Mechanical Keyboard,ELECTRONICS,0,89.5,15,0,LATAM,Pending,Charlie Davis
+ORD-10004,04-Aug-2026,Emily Wilson,emily.wilson@example.com,Desk Mat,Office Supplies,12,19.99,,239.88,,Pending,Alice Johnson
+ORD-10031,09/28/2025,michael wilson,michael.wilson_at_example.com,Wireless Mouse,ELECTRONICS,5,29.99,0.05,149.95,Asia-Pacific,Pending,
+ORD-10384,2026-05-07,Jessica Smith,jessica.smith@example.com,Ergonomic Chiar,,11,$320.00,0,3520,europe,pending,
+ORD-10218,2025-05-19,EMILY JACKSON,emily.jackson@example.com,27-inch Monitor,Elec.,12,$249.99,5,3449.86,,Refunded,Alice Johnson
+ORD-10470,12/22/2025,Mei Brown,mei.brown@example.com,Desk Mat,,14,$19.99,0.1,279.86,Asia-Pacific,Refunded,
+ORD-10401,2025-08-21,Michael Taylor,michael.taylor@example.com,USB-C Hub,Accessories,-5,45,0.15,-225,Latin America,Refunded,"Smith, Bob"
+ORD-10475,,,,Desk Mat,Office Supplies,0,19.99,0.15,0,EU,Refunded,Diana Prince
+ORD-10621,17-Jan-2026,David Harris,david.harris@example.com,Noise Cancelling Headphones,Audio,9,199,10,$1791.0,Europe,Refunded,Charlie Davis
+ORD-10531,2026-08-09,Emily Wilson,emily.wilson@example.com,Desk Mat,Office Supplies,11,$19.99,,219.89,Asia-Pacific,Pending,Diana Prince
+ORD-10132,2026-01-01,Laura Brown,laura.brown@example.com,USB-C Hub,Accessories,9999,TBD,0.2,0,Asia-Pacific,Pending,
+ORD-10106,2026/09/21,,,Wireless Mouse,Electronics,2,$29.99,15%,59.98,asia-pacific,Complted,Diana Prince
+ORD-10575,07-Nov-2025,daniel taylor,daniel.taylor@example.com,Webcam HD,Electronics,2,59.99,0.15,119.98,APAC,Refunded,Diana Prince
+ORD-10426,23-Nov-2025,Laura Thomas,laura.thomas@example.com,27-inch Monitor,Elec.,4,249.99,5,999.96,Asia-Pacific,Pending,Fiona Gallagher
+ORD-10033,2025-10-03,Michael Jackson,michael.jackson@example.com,Bluetooth Speaker,Audio,6,75,,450,Asia-Pacific,Refunded,Diana Prince
+ORD-10016,09-Nov-2025,SARAH WILSON,sarah.wilson@example.com,Mechanical Keyboard,Electronics,9999,89.5,,894910.5,North America,cancelled,"Davis, Charlie"
+ORD-10404,2025-02-08,Michael Garcia,,27-inch Monitor,Electronics,9,249.99,15,2587.4,Latin America,Cancled,Evan Wright
+ORD-10374,09/18/2025,Mei Brown,mei.brown_at_example.com,Laptop Stand,Accessories,14,34,0.05,476,Asia-Pacific,Refunded,
+ORD-10041,2026-11-06,John Harris,john.harris@example.com,Bluetooth Speaker,Audio,13,75,15%,975,Europe,,"Prince, Diana"
+ORD-10640,2025-04-20,Laura White,laura.white@example.com,USB-C Hub,Accessories,4,45,0.2,207,Europe,Completed,Charlie Davis
+ORD-10349,2026-07-09,chris smith,chris.smith@example.com,Wireless Mouse,Electronics,14,29.99,5%,482.84,North America,,Evan Wright
+ORD-10578,2026-06-26,laura chen,laura.chen@example.com,Laptop Stand,Accessories,1,34,,34,Latin America,Cancelled,Diana Prince
+ORD-10225,2026/07/04,Jessica Thomas,jessica.thomas_at_example.com,Ergonomic Chair,Furniture,11,320,,3520,APAC,Pending,Alice Johnson
+ORD-10290,2026-10-06,LAURA SMITH,laura.smith@example.com,USB-C Hub,Accessories,12,45,0.2,$540.0,Asia-Pacific,PENDING,"Davis, Charlie"
+ORD-10320,09/03/2025,Laura Wilson,laura.wilson@example.com,Mechanical Keyboard,ELECTRONICS,11,89.5,,984.5,Asia-Pacific,completed,
+ORD-10639,2026/07/17,Mei White,mei.white@example.com,Webcam HD,Electronics,11,59.99,10,758.87,,COMPLETED,"Prince, Diana"
+ORD-10200,07/10/2026,sarah harris,sarah.harris@example.com,Laptop Stand,accessories,8,34,0.1,272,LATAM,Refunded,Alice Johnson
+ORD-10270,2026-05-12,michael smith,michael.smith@example.com,Ergonomic Chair,Furniture,13,$320.00,0,4160,North America,Completed,
+ORD-10612,28-Jun-2026,John Thomas,,usb-c hub,Accessories,2,45,0.05,90,APAC,Refunded,Bob Smith
+ORD-10007,2025-03-22,Jessica Smith,jessica.smith@example.com,Desk Mat,Office Supplies,4,,10,0,Asia-Pacific,Cancelled,
+ORD-10456,2026-11-08,,,Wireless Mouse,Electronics,-2,29.99,5%,-68.98,Asia-Pacific,Cancelled,"Prince, Diana"
+ORD-10156,2025-06-19,jessica anderson,,27-inch Monitor,ELECTRONICS,10,249.99,,2499.9,Latin America,Refunded,"Johnson, Alice"
+ORD-10516,2025-02-30,Carlos Harris,carlos.harris@example.com,Laptop Stand,ACCESSORIES,6,$34.00,0.1,204,Latin America,REFUNDED,"Prince, Diana"
+ORD-10178,2025-05-01,Carlos Brown,,Webcam HD,Electronics,13,59.99,15,779.87,North America,Cancelled,
+ORD-10175,2026/05/09,John White,john.white@example.com,Ergonomic Chiar,Furniture,2,320,0.1,736,North America,Refunded,"Wright, Evan"
+ORD-10364,2026-07-02,Jessica Smith,jessica.smith@example.com,Bluetooth Speaker,Audio,12,75,20%,$900.0,europe,Complted,"Johnson, Alice"
+ORD-10440,2026-02-05,,,USB-C Hub,Accessories,14,45,0.05,630,north america,pending,
+ORD-10082,24-Oct-2025,John Taylor,john.taylor@example.com,Laptop Stand,Accessories,9,34,0,351.9,asia-pacific,Refunded,"Gallagher, Fiona"
+ORD-10607,2025-04-21,CHRIS ANDERSON,chris.anderson@example.com,wireless mouse,ELECTRONICS,9,29.99,20,269.91,EU,COMPLETED,Charlie Davis
+ORD-10169,2026-10-12,Carlos Chen,,Ergonomic Chair,Furniture,9,TBD,0.1,0,Europe,UPDATED,
+ORD-10591,2025-10-27,Carlos Jackson,carlos.jackson@example.com,Mechanical Keyboard,Electronics,13,89.5,5%,1338.02,Asia-Pacific,UPDATED,Evan Wright
+ORD-10568,2026-08-11,Chris Wilson,,Laptop Stand,Accessories,7,34,0.1,238,Asia-Pacific,Refunded,Alice Johnson
+ORD-10376,09-Aug-2026,Daniel Taylor,daniel.taylor@example.com,Webcam HD,Electronics,15,$59.99,0.05,899.85,APAC,Pending,Bob Smith
+ORD-10583,,Michael White,michael.white@example.com,webcam hd,Electronics,11,59.99,0,659.89,north america,completed,Evan Wright
+ORD-10065,2025-10-28,Sarah Doe,sarah.doe@example.com,Ergonomic Chair,Furniture,14,$320.00,,4480,Asia-Pacific,Cancelled,Diana Prince
+ORD-10246,2025-02-30,Carlos Smith,carlos.smith@example.com,Desk Mat,Office Supplies,0,19.99,0.15,0,North America,Cancelled,
+ORD-10503,2026-07-18,Sarah Thomas,sarah.thomas@example.com,Mechanical Keyboard,Electronics,9,89.5,,926.32,Latin America,Cancelled,"Prince, Diana"
+ORD-10535,06/14/2025,Sarah Thomas,sarah.thomas@example.com,27-inch Monitor,Electronics,7,249.99,10,1749.93,Europe,Cancelled,Alice Johnson
+ORD-10365,2025-04-29,Michael Anderson,,Wireless Mouse,Electronics,13,29.99,10,389.87,North America,,Charlie Davis
+ORD-10341,2026/09/10,Laura Thomas,laura.thomas@example.com,Ergonomic Chair,Furniture,5,320,0.2,1840,EU,REFUNDED,"Smith, Bob"
+ORD-10619,03/20/2026,John Garcia,john.garcia@example.com,Mechanical Keyboard,Electronics,12,89.5,15,1074,EU,PENDING,
+ORD-10416,24-Sep-2025,michael anderson,michael.anderson@example.com,Bluetooth Speaker,Audio,1,75,0.15,86.25,asia-pacific,Pending,Evan Wright
+ORD-10135,2025-04-14,Sarah Thomas,sarah.thomas@example.com,Laptop Stand,Accessories,8,34,0.15,312.8,North America,refunded,Alice Johnson
+ORD-10534,2026-09-17,SARAH TAYLOR,sarah.taylor@example.com,Webcam HD,Electronics,5,59.99,0.2,299.95,asia-pacific,COMPLETED,"Prince, Diana"
+ORD-10422,08/09/2025,Emily Brown,emily.brown@example.com,Wireless Mouse,Elec.,2,29.99,10%,59.98,North America,Completed,Fiona Gallagher
+ORD-10610,2026-11-21,Daniel Anderson,daniel.anderson@example.com,Desk Mat,Office Supplies,7,19.99,0.05,$139.93,,cancelled,Charlie Davis
+ORD-10434,2025-07-15,Daniel Chen,daniel.chen@example.com,Desk Mat,OFFICE SUPPLIES,15,19.99,0.05,299.85,Asia-Pacific,,"Davis, Charlie"
+ORD-10130,2026-08-29,Mei Anderson,mei.anderson@example.com,27-inch Monitor,Electronics,1,249.99,0.05,$249.99,North America,,
+ORD-10460,05-May-2025,Daniel Doe,daniel.doe@example.com,Noise Cancelling Headphones,audio,13,-199,0.1,-2587,North America,Refunded,Diana Prince
+ORD-10306,2025-06-15,David Chen,david.chen@example.com,27-inch Monitor,Electronics,4,249.99,0,999.96,Asia-Pacific,Cancelled,Bob Smith
+ORD-10120,2026-03-16,Jane Taylor,,Desk Mat,Office Supplies,3,19.99,0.2,59.97,north america,COMPLETED,Alice Johnson
+ORD-10439,2025-07-29,Daniel Chen,daniel.chen@example.com,USB-C Hub,ACCESSORIES,12,45,0.05,540,North America,pending,"Prince, Diana"
+ORD-10100,03/28/2025,Daniel Wilson,daniel.wilson@example.com,USB-C Hub,accessories,5,45,0.1,225,Europe,Refunded,
+ORD-10075,01/10/2026,,,Bluetooth Speaker,Audio,9,75,1.5,675,,Completed,Charlie Davis
+ORD-10513,2026-10-12,,,Desk Mat,Office Supplies,10,19.99,,199.9,Latin America,Pending,Fiona Gallagher
+ORD-10599,2026-03-17,Daniel Chen,daniel.chen@example.com,Wireless Mouse,ELECTRONICS,11,29.99,0.05,379.37,EU,PENDING,Bob Smith
+ORD-10330,2025-01-27,emily harris,emily.harris@example.com,Mechanical Keyboard,ELECTRONICS,6,89.5,20,617.55,europe,COMPLETED,Charlie Davis
+ORD-10638,2025-10-19,Mei Smith,mei.smith@example.com,Mechanical Keyboard,,15,89.5,5%,1342.5,EU,Cancelled,Evan Wright
+ORD-10010,07-Aug-2025,John Brown,john.brown@example.com,Desk Mat,Office Supplies,8,19.99,0,159.92,North America,COMPLETED,Diana Prince
+ORD-10011,2026-06-05,Michael Smith,michael.smith@example.com,Mechanical Keyboard,ELECTRONICS,11,89.5,15%,984.5,Europe,cancelled,"Prince, Diana"
+ORD-10343,19-Mar-2026,carlos jackson,carlos.jackson@example.com,27-inch Monitor,ELECTRONICS,2,$249.99,10%,499.98,Asia-Pacific,Refunded,"Wright, Evan"
+ORD-10079,2025-09-28,sarah wilson,sarah.wilson@example.com,Laptop Stand,Accessories,9,,15,0,APAC,Refunded,Diana Prince
+ORD-10543,18-Aug-2025,Sarah Wilson,sarah.wilson@example.com,usb-c hub,accessories,10,45,0.2,$450.0,Europe,Refunded,Diana Prince
+ORD-10263,2025-01-26,Jessica Brown,jessica.brown@example.com,Ergonomic Chair,Furniture,13,-320,10%,-4160,,Completed,"Johnson, Alice"
+ORD-10050,2025-10-22,Emily Smith,emily.smith@example.com,27-inch Monitor,ELECTRONICS,4,$249.99,,999.96,North America,CANCELLED,Charlie Davis
+ORD-10457,2026-05-22,CARLOS BROWN,,Mechanical Keyboard,Electronics,9,89.5,0.1,805.5,APAC,Cancelled,Alice Johnson
+ORD-10254,2025-07-18,David Wilson,david.wilson_at_example.com,bluetooth speaker,AUDIO,-4,75,10,-345,Asia-Pacific,Pending,
+ORD-10596,2025-04-05,Mei Chen,mei.chen@example.com,Noise Cancelling Headphones,Audio,14,199,5%,2786,North America,Completed,"Prince, Diana"
+ORD-10125,2026-04-06,Chris Smith,chris.smith@example.com,Laptop Stand,Accessories,12,34,0.1,408,EU,Pending,Diana Prince
+ORD-10633,10/27/2025,Chris Brown,chris.brown@example.com,Mechanical Keyboard,Electronics,2,-89.5,,-179,North America,Completed,
+ORD-10108,2025-06-27,JESSICA TAYLOR,jessica.taylor@example.com,Wireless Mouse,electronics,9,29.99,0.15,269.91,Latin America,Refunded,Alice Johnson
+ORD-10267,2026-05-18,David Harris,david.harris@example.com,Wireless Mouse,Elec.,11,29.99,15%,329.89,latin america,PENDING,Charlie Davis
+ORD-10307,2025-03-07,jane harris,jane.harris@example.com,Noise Cancelling Headphones,Audio,9,199,0,1791,Latin America,Completed,Evan Wright
+ORD-10073,17-Nov-2025,Emily Chen,emily.chen@example.com,Noise Cancelling Headphones,audio,8,199,0.1,1830.8,Latin America,refunded,Bob Smith
+ORD-10437,2025-07-07,CHRIS SMITH,chris.smith@example.com,Noise Cancelling Headphones,Audio,9,199,5,1791,Europe,Cancelled,
+ORD-10579,2026-10-24,LAURA HARRIS,laura.harris@example.com,27-inch Monitor,Electronics,14,249.99,0.05,3499.86,APAC,REFUNDED,Diana Prince
+ORD-10019,2025-03-28,Carlos Garcia,carlos.garcia@example.com,27in Monitor,ELECTRONICS,8,249.99,20,2299.91,Latin America,Pending,
+ORD-10023,2026-11-10,CARLOS THOMAS,,Webcam HD,Electronics,14,59.99,,965.84,LATAM,Completed,
+ORD-10495,2025-11-23,Daniel Thomas,daniel.thomas_at_example.com,Webcam HD,Electronics,2,59.99,20,119.98,Asia-Pacific,Cancelled,"Davis, Charlie"
+ORD-10441,10/24/2025,Laura Jackson,laura.jackson@example.com,Mech Keyboard,,7,89.5,0.2,626.5,LATAM,Cancelled,Diana Prince
+ORD-10369,2025-02-27,Jessica Brown,jessica.brown@example.com,Noise Cancelling Headphones,Audio,4,199,0.2,915.4,Europe,Refunded,Fiona Gallagher
+ORD-10566,2025-07-06,John Jackson,john.jackson@example.com,Mechanical Keyboard,ELECTRONICS,7,,0.05,0,Asia-Pacific,Completed,"Prince, Diana"
+ORD-10268,2026-01-06,Laura Thomas,laura.thomas@example.com,Mech Keyboard,,3,89.5,,268.5,,Complted,Diana Prince
+ORD-10509,2025-10-26,Mei Brown,mei.brown@example.com,Laptop Stand,Accessories,-3,34,0.05,-102,APAC,Complted,Fiona Gallagher
+ORD-10231,2025-12-23,MICHAEL WHITE,michael.white@example.com,Noise Cancelling Headphones,Audio,10,199,10%,1990,Latin America,cancelled,Fiona Gallagher
+ORD-10310,2025-12-13,MICHAEL THOMAS,michael.thomas@example.com,USB-C Hub,Accessories,11,USD 45.00,1.5,495,Latin America,Cancelled,
+ORD-10264,2025-11-12,,,Mech Keyboard,Electronics,13,89.5,0.2,1163.5,Latin America,Completed,"Prince, Diana"
+ORD-10119,2025-09-02,JANE THOMAS,,usb-c hub,Accessories,3,45,0.2,155.25,asia-pacific,Pending,
+ORD-10220,25-May-2026,Daniel Doe,daniel.doe@example.com,Desk Mat,OFFICE SUPPLIES,5,19.99,10%,99.95,north america,Completed,"Johnson, Alice"
+ORD-10164,2025-09-19,Jessica Chen,jessica.chen_at_example.com,Noise Cancelling Headphones,Audio,13,199,0.1,2587,Europe,Completed,Bob Smith
+ORD-10167,2026-03-22,Jane Chen,jane.chen_at_example.com,noise cancelling headphones,AUDIO,5,199,10%,995,Asia-Pacific,Refunded,Diana Prince
+ORD-10028,2026-07-18,mei jackson,mei.jackson@example.com,27-inch Monitor,Electronics,12,249.99,15,2999.88,North America,cancelled,Bob Smith
+ORD-10379,07/02/2026,Sarah Chen,sarah.chen@example.com,Ergonomic Chair,Furniture,15,USD 320.00,10%,4800,EU,Pending,Alice Johnson
+ORD-10055,2025-06-01,michael taylor,michael.taylor@example.com,Mechanical Keyboard,Electronics,8,89.5,,823.4,Asia-Pacific,cancelled,Alice Johnson
+ORD-10209,2025-12-23,Emily Harris,emily.harris@example.com,Noise Cancelling Headphones,AUDIO,14,199,10%,3203.9,,completed,Evan Wright
+ORD-10187,2025-02-25,Chris Jackson,chris.jackson_at_example.com,Noise Cancelling Headphones,Audio,8,199,0.05,1592,Latin America,UPDATED,"Davis, Charlie"
+ORD-10234,11-May-2025,John Anderson,,Ergonomic Chair,Furniture,12,320,20%,3840,Latin America,Pending,"Prince, Diana"
+ORD-10144,2026-10-25,David Taylor,david.taylor@example.com,Laptop Stand,Accessories,5,34,10%,170,North America,Refunded,"Gallagher, Fiona"
+ORD-10492,01/01/2025,Sarah Brown,sarah.brown@example.com,27in Monitor,Electronics,1,249.99,0.15,249.99,Latin America,Refunded,Diana Prince
+ORD-10342,2025-08-27,,,Noise Cancelling Headphones,Audio,3,-199,0.15,-597,Latin America,Refunded,"Smith, Bob"
+ORD-10576,2025-12-13,,,Mechanical Keyboard,Electronics,3,89.5,1.5,$268.5,,Cancelled,Bob Smith
+ORD-10608,2025-09-04,Laura Harris,laura.harris@example.com,27-inch Monitor,electronics,-4,249.99,10%,-1149.95,North America,Cancelled,"Johnson, Alice"
+ORD-10428,2025-10-12,Carlos Taylor,,Desk Mat,Office Supplies,1,19.99,15%,19.99,APAC,Completed,"Smith, Bob"
+ORD-10314,2026-02-26,John Thomas,john.thomas@example.com,Noise Cancelling Headphones,Audio,10,199,0.15,1990,Latin America,Refunded,Bob Smith
+ORD-10087,2026-02-23,Michael Garcia,michael.garcia@example.com,Webcam HD,ELECTRONICS,0,USD 59.99,0.1,$0.0,north america,Refunded,Fiona Gallagher
+ORD-10051,2025-01-07,Michael Harris,michael.harris_at_example.com,wireless mouse,Electronics,8,29.99,0.1,239.92,North America,pending,"Wright, Evan"
+ORD-10196,2025-04-15,,,Wireless Mouse,Electronics,5,$29.99,0.1,172.44,Latin America,,"Smith, Bob"
+ORD-10351,2025-05-08,Mei Thomas,,Noise Cancelling Headphones,Audio,12,199,,2388,APAC,Cancelled,Alice Johnson
+ORD-10496,2026-03-11,CHRIS GARCIA,chris.garcia_at_example.com,Bluetooth Speaker,Audio,8,75,0.15,600,,Cancled,Charlie Davis
+ORD-10114,2025-10-08,EMILY TAYLOR,emily.taylor@example.com,Wireless Mouse,electronics,12,29.99,0,413.86,Europe,REFUNDED,
+ORD-10038,26-Apr-2026,David Anderson,,Noise Cancelling Headphones,Audio,13,199,5%,2975.05,Europe,Cancelled,"Gallagher, Fiona"
+ORD-10058,2025-12-08,Carlos Brown,carlos.brown@example.com,Webcam HD,Electronics,6,$59.99,5%,413.93,Latin America,Completed,Bob Smith
+ORD-10508,02/27/2026,Michael Wilson,,Mechanical Keyboard,Electronics,12,89.5,15,1235.1,Asia-Pacific,PENDING,"Davis, Charlie"
+ORD-10372,07/31/2025,jane white,,Mechanical Keyboard,Electronics,,89.5,0.2,0,Asia-Pacific,REFUNDED,Diana Prince
+ORD-10037,11/22/2025,,,USB-C Hub,Accessories,14,45,,630,North America,REFUNDED,Bob Smith
+ORD-10523,2025/12/30,mei harris,mei.harris@example.com,usb-c hub,Accessories,,45,0.1,0,,Cancelled,Fiona Gallagher
+ORD-10567,2025-06-23,David Wilson,david.wilson@example.com,Wireles Mouse,electronics,8,-29.99,0.1,-239.92,Latin America,Cancelled,Bob Smith
+ORD-10609,2026-04-16,michael wilson,michael.wilson_at_example.com,Laptop Stand,Accessories,14,34,20,547.4,Europe,Refunded,"Prince, Diana"
+ORD-10620,,Sarah Thomas,sarah.thomas@example.com,USB-C Hub,accessories,9999,45,0.15,$449955.0,north america,Pending,"Prince, Diana"
+ORD-10542,2026-02-12,JANE WILSON,jane.wilson@example.com,Webcam HD,Elec.,3,,0.1,0,,Pending,
+ORD-10139,2025-06-03,Laura Harris,laura.harris@example.com,Bluetooth Speaker,Audio,5,75,0.2,375,LATAM,Cancelled,Evan Wright
+ORD-10145,2025-02-30,,,Wireless Mouse,Elec.,11,29.99,15,329.89,Asia-Pacific,Pending,"Prince, Diana"
+ORD-10008,2025-01-22,sarah harris,sarah.harris_at_example.com,Wireless Mouse,ELECTRONICS,11,29.99,20%,329.89,Europe,refunded,Alice Johnson
+ORD-10436,2025-02-02,Emily Wilson,emily.wilson@example.com,Mechanical Keyboard,electronics,15,89.5,10%,1342.5,APAC,,Alice Johnson
+ORD-10227,2026-05-28,Emily Jackson,emily.jackson@example.com,USB-C Hub,Accessories,3,45,0.15,155.25,,Completed,Evan Wright
+ORD-10189,2026-05-27,Carlos White,carlos.white@example.com,Laptop Stand,Accessories,14,34,,476,North America,Cancled,Charlie Davis
+ORD-10411,2026-11-22,DANIEL CHEN,daniel.chen@example.com,USB-C Hub,ACCESSORIES,4,45,10%,207,latin america,Pending,
+ORD-10546,2026-09-05,Mei Brown,mei.brown@example.com,Ergonomic Chair,Furniture,7,320,15%,2240,North America,Completed,Charlie Davis
+ORD-10066,2025-07-11,Jessica Anderson,jessica.anderson@example.com,webcam hd,Electronics,-5,59.99,0.1,-344.94,Asia-Pacific,refunded,
+ORD-10398,08/15/2026,Mei Wilson,,Wireles Mouse,ELECTRONICS,,29.99,,0,Europe,Pending,Evan Wright
+ORD-10155,2025-11-18,Carlos White,carlos.white@example.com,Noise Cancelling Headphones,Audio,8,199,20%,1592,Europe,COMPLETED,Bob Smith
+ORD-10438,03-Aug-2026,JOHN THOMAS,john.thomas@example.com,Ergonomic Chair,FURNITURE,-1,320,0.1,-320,Latin America,COMPLETED,Evan Wright
+ORD-10173,2026-11-10,laura garcia,laura.garcia@example.com,USB-C Hub,ACCESSORIES,6,45,10,270,North America,PENDING,Bob Smith
+ORD-10581,2026-02-10,Laura Doe,laura.doe@example.com,Wireless Mouse,Electronics,2,,0,0,Europe,PENDING,Charlie Davis
+ORD-10112,06/12/2026,,,Desk Mat,Office Supplies,12,-19.99,15%,-239.88,North America,refunded,Diana Prince
+ORD-10553,2025-11-07,EMILY WHITE,emily.white@example.com,Ergonomic Chair,Furniture,15,320,0.05,4800,Europe,Completed,Diana Prince
+ORD-10528,01/22/2026,mei white,mei.white@example.com,27-inch monitor,Electronics,8,249.99,0.2,1999.92,LATAM,,
+ORD-10537,2025-10-26,Jane Smith,jane.smith@example.com,Noise Cancelling Headphones,Audio,1,199,,$199.0,Asia-Pacific,Cancelled,Fiona Gallagher
+ORD-10628,02-Feb-2025,david thomas,david.thomas@example.com,Webcam HD,Electronics,12,59.99,0.2,827.86,EU,Pending,"Prince, Diana"
+ORD-10527,2025/06/28,Michael Chen,michael.chen@example.com,Mechanical Keyboard,electronics,6,,0.1,$0.0,North America,CANCELLED,"Prince, Diana"
+ORD-10520,2026-04-17,Sarah Garcia,sarah.garcia@example.com,Wireless Mouse,Electronics,14,29.99,,419.86,APAC,Refunded,Evan Wright
+ORD-10207,31-Oct-2026,John Garcia,john.garcia@example.com,Wireless Mouse,Electronics,11,29.99,0.15,329.89,north america,Cancelled,"Smith, Bob"
+ORD-10153,2025-04-29,John Doe,john.doe@example.com,Noise Cancelling Headphones,Audio,6,199,0.15,1194,Asia-Pacific,Refunded,
+ORD-10295,2025-09-28,Chris Brown,chris.brown@example.com,USB-C Hub,Accessories,1,45,0.1,45,Europe,REFUNDED,"Prince, Diana"
+ORD-10058,2025-12-08,Carlos Brown,carlos.brown@example.com,Webcam HD,Electronics,6,$59.99,5%,413.93,Latin America,UPDATED,Bob Smith
+ORD-10410,2025-11-01,Emily Thomas,emily.thomas@example.com,Webcam HD,ELECTRONICS,10,59.99,10,599.9,Asia-Pacific,CANCELLED,Diana Prince
+ORD-10632,09/07/2026,jessica harris,jessica.harris@example.com,Mechanical Keyboard,Electronics,11,89.5,5%,984.5,Asia-Pacific,REFUNDED,Bob Smith
+ORD-10168,2025-01-07,Laura Smith,laura.smith@example.com,Mechanical Keyboard,Electronics,5,$89.50,0.15,447.5,North America,PENDING,Diana Prince
+ORD-10510,2026-05-04,Michael Anderson,michael.anderson@example.com,Ergonomic Chair,furniture,3,320,0,960,asia-pacific,pending,Charlie Davis
+ORD-10466,2025-07-19,john anderson,john.anderson@example.com,Desk Mat,OFFICE SUPPLIES,14,19.99,,321.84,Latin America,Pending,Fiona Gallagher
+ORD-10481,2025-06-18,JOHN ANDERSON,john.anderson@example.com,Desk Mat,Office Supplies,7,19.99,0.15,$139.93,Asia-Pacific,Cancelled,Evan Wright
+ORD-10138,2026-03-10,carlos thomas,carlos.thomas@example.com,Bluetooth Speaker,AUDIO,7,75,,525,Latin America,Completed,Evan Wright
+ORD-10127,2026-10-24,Michael Smith,michael.smith@example.com,Wireless Mouse,Electronics,12,29.99,0.15,359.88,,Pending,
+ORD-10303,2025-01-28,Carlos Brown,carlos.brown@example.com,Ergonomic Chair,Furniture,3,,20,0,Latin America,Refunded,Bob Smith
+ORD-10274,2026-02-22,Emily Smith,emily.smith@example.com,Noise Cancelling Headphones,Audio,5,199,20,995,Europe,Cancelled,"Prince, Diana"
+ORD-10574,05/26/2025,Chris Thomas,chris.thomas@example.com,Webcam HD,ELECTRONICS,11,,0.05,0,EU,Refunded,
+ORD-10397,2025-10-13,emily brown,emily.brown@example.com,Webcam HD,Electronics,11,,0.2,0,Latin America,Refunded,Bob Smith
+ORD-10603,03/28/2025,MICHAEL GARCIA,michael.garcia@example.com,Noise Cancelling Headphones,Audio,,199,0.2,0,Europe,Completed,Charlie Davis
+ORD-10278,2026/03/17,,,Webcam HD,electronics,13,59.99,20,779.87,LATAM,Refunded,Alice Johnson
+ORD-10624,2026-08-31,JANE SMITH,,Ergonomic Chair,Furniture,3,-320,0.05,-960,,Cancelled,Fiona Gallagher
+ORD-10104,08/18/2026,Sarah Jackson,sarah.jackson@example.com,Ergonomic Chair,,,320,,0,,Cancelled,Bob Smith
+ORD-10192,2025-06-20,Jane Smith,,Webcam HD,Electronics,15,USD 59.99,0.05,$899.85,Asia-Pacific,PENDING,"Smith, Bob"
+ORD-10054,2026-09-25,MEI ANDERSON,mei.anderson@example.com,Bluetooth Speaker,Audio,4,75,0.2,300,North America,Pending,Charlie Davis
+ORD-10154,2025-02-30,,,Bluetooth Speaker,Audio,10,75,10%,750,Latin America,Completed,"Prince, Diana"
+ORD-10181,,John Smith,john.smith@example.com,mechanical keyboard,electronics,1,89.5,,102.92,Latin America,Cancelled,"Wright, Evan"
+ORD-10650,2026-11-15,michael brown,michael.brown_at_example.com,USB-C Hub,Accessories,4,45,0.05,180,Asia-Pacific,Cancelled,"Prince, Diana"
+ORD-10594,,SARAH DOE,sarah.doe@example.com,mechanical keyboard,Electronics,6,89.5,0.2,537,,cancelled,Diana Prince
+ORD-10605,01/06/2026,daniel anderson,daniel.anderson@example.com,Mechanical Keyboard,electronics,14,89.5,,1253,Latin America,Refunded,Charlie Davis
+ORD-10637,04-Jul-2026,David Doe,david.doe_at_example.com,Laptop Stand,Accessories,9999,34,,339966,North America,CANCELLED,Charlie Davis
+ORD-10644,2026-06-21,Chris Smith,chris.smith@example.com,Webcam HD,ELECTRONICS,5,59.99,0.1,344.94,Latin America,cancelled,
+ORD-10469,2026-08-21,Emily Jackson,emily.jackson@example.com,27-inch Monitor,Electronics,9,249.99,0,2587.4,Asia-Pacific,,
+ORD-10337,2025/06/10,Emily Taylor,,Desk Mat,Office Supplies,8,19.99,0.15,183.91,Asia-Pacific,completed,
+ORD-10072,2025-01-30,carlos harris,carlos.harris@example.com,Bluetooth Speaker,,0,75,20,0,Asia-Pacific,completed,
+ORD-10232,2025-12-17,Sarah Brown,sarah.brown_at_example.com,Bluetooth Speaker,Audio,2,$75.00,0.15,,North America,,
+ORD-10545,2025-10-03,John Jackson,john.jackson@example.com,usb-c hub,Accessories,15,45,,776.25,EU,CANCELLED,
+ORD-10462,2026-05-22,Sarah Brown,sarah.brown_at_example.com,Mechanical Keyboard,Electronics,14,89.5,0.05,1440.95,,Refunded,"Davis, Charlie"
+ORD-10626,2026-05-24,MEI TAYLOR,mei.taylor@example.com,Desk Mat,,7,19.99,,139.93,Asia-Pacific,pending,
+ORD-10248,2026-08-17,Jane Doe,,bluetooth speaker,Audio,3,75,,225,North America,Pending,
+ORD-10143,2026-11-30,michael garcia,michael.garcia@example.com,Bluetooth Speaker,Audio,7,USD 75.00,0.05,603.75,Latin America,Refunded,Alice Johnson
+ORD-10003,2026-04-10,Emily Brown,emily.brown@example.com,Mechanical Keyboard,Electronics,7,89.5,,626.5,Europe,completed,Alice Johnson
+ORD-10649,2026/10/07,Sarah Doe,sarah.doe@example.com,Wireless Mouse,Electronics,2,29.99,15%,$59.98,North America,Cancelled,
+ORD-10005,13-Jun-2025,CHRIS HARRIS,chris.harris@example.com,Ergonomic Chair,Furniture,15,320,0.1,4800,North America,Pending,
+ORD-10361,02/16/2026,Michael Doe,michael.doe@example.com,27-inch Monitor,Electronics,4,249.99,15%,999.96,North America,Completed,Fiona Gallagher
+ORD-10260,04/25/2025,Jessica Brown,jessica.brown@example.com,Laptop Stand,Accessories,12,34,0,408,North America,Pending,Evan Wright
+ORD-10026,,David Harris,david.harris@example.com,Webcam HD,electronics,,59.99,0.15,0,,Refunded,Bob Smith
+ORD-10373,2026-07-06,Mei Smith,mei.smith_at_example.com,Wireless Mouse,Electronics,4,29.99,0.2,119.96,LATAM,Cancled,Fiona Gallagher
+ORD-10203,2026-06-26,JANE TAYLOR,jane.taylor@example.com,Mech Keyboard,Electronics,11,TBD,20%,0,North America,Cancelled,Fiona Gallagher
+ORD-10047,05/10/2025,Daniel Smith,daniel.smith@example.com,Ergonomic Chair,Furniture,15,USD 320.00,20%,5520,,Refunded,Diana Prince
+ORD-10519,2025-11-03,,,Noise Cancelling Headphones,Audio,1,199,15,199,Asia-Pacific,Refunded,"Smith, Bob"
+ORD-10317,2025-11-30,Laura Garcia,laura.garcia@example.com,Noise Cancelling Headphones,Audio,14,199,0.1,3203.9,North America,completed,Evan Wright
+ORD-10223,2026-07-31,Mei Garcia,mei.garcia@example.com,27in Monitor,ELECTRONICS,2,249.99,0.2,574.98,Latin America,Cancelled,Fiona Gallagher
+ORD-10282,2026-08-16,EMILY TAYLOR,emily.taylor@example.com,27-inch Monitor,Electronics,5,249.99,10%,1249.95,Latin America,Refunded,"Wright, Evan"
+ORD-10615,2025-09-12,LAURA DOE,,Desk Mat,Office Supplies,15,19.99,1.5,344.83,Asia-Pacific,Refunded,
+ORD-10116,2025-08-11,Jane Brown,jane.brown@example.com,Webcam HD,,9,59.99,15,539.91,North America,cancelled,Evan Wright
+ORD-10338,2026-05-29,Carlos Smith,,Mechanical Keyboard,Electronics,12,$89.50,15%,1074,Europe,Pending,Fiona Gallagher
+ORD-10363,,Jessica Garcia,jessica.garcia@example.com,mechanical keyboard,Electronics,15,,,0,asia-pacific,Cancelled,"Gallagher, Fiona"
+ORD-10560,2026-09-23,Mei Wilson,mei.wilson@example.com,Desk Mat,Office Supplies,5,19.99,0.15,99.95,Asia-Pacific,Cancelled,
+ORD-10629,2025/02/13,Sarah White,sarah.white@example.com,USB-C Hub,Accessories,-3,45,0.2,-135,europe,Cancelled,
+ORD-10172,2025/03/19,DANIEL GARCIA,daniel.garcia@example.com,Bluetooth Speaker,,9,75,15,675,latin america,CANCELLED,Evan Wright
+ORD-10018,11/13/2025,Emily Thomas,emily.thomas@example.com,Webcam HD,Elec.,1,59.99,0.2,68.99,Asia-Pacific,Refunded,Evan Wright
+ORD-10133,2025-11-24,Jane Chen,jane.chen@example.com,Wireles Mouse,,1,29.99,0.15,29.99,Europe,Refunded,
+ORD-10288,2026/01/07,Carlos Smith,carlos.smith@example.com,Wireless Mouse,,14,$29.99,0.05,482.84,Latin America,Refunded,Charlie Davis
+ORD-10126,2025-06-28,Chris Jackson,,Mechanical Keyboard,ELECTRONICS,-2,89.5,,-205.85,Asia-Pacific,Completed,
+ORD-10195,2025-03-23,Sarah White,sarah.white@example.com,Laptop Stand,Accessories,-2,34,0.15,-78.2,Latin America,refunded,"Johnson, Alice"
+ORD-10467,08/16/2025,Emily Brown,emily.brown@example.com,Ergonomic Chair,Furniture,1,320,,320,asia-pacific,Completed,"Gallagher, Fiona"
+ORD-10103,2026-07-02,Mei Thomas,mei.thomas@example.com,Ergonomic Chiar,furniture,3,320,0.15,960,Asia-Pacific,REFUNDED,Alice Johnson
+ORD-10387,2026-09-12,carlos taylor,carlos.taylor@example.com,USB-C Hub,Accessories,4,45,0,207,North America,,
+ORD-10385,2025-05-30,LAURA WILSON,laura.wilson_at_example.com,Webcam HD,electronics,1,59.99,15%,59.99,North America,Cancelled,Fiona Gallagher
+ORD-10210,2025-04-24,Jessica Doe,jessica.doe@example.com,Ergonomic Chair,Furniture,12,320,0.2,4416,North America,Complted,
+ORD-10205,2026-06-15,David Doe,david.doe@example.com,Wireless Mouse,Electronics,10,,0,0,,Pending,
+ORD-10163,2025-09-15,Jessica Wilson,jessica.wilson@example.com,Bluetooth Speaker,Audio,3,-75,0.05,-225,North America,Refunded,"Davis, Charlie"
+ORD-10367,2025/02/23,Michael Jackson,michael.jackson@example.com,USB-C Hub,Accessories,9999,$45.00,0.2,517448.25,Asia-Pacific,Pending,
+ORD-10452,2025-10-01,DANIEL WHITE,daniel.white@example.com,Bluetooth Speaker,Audio,-5,75,10,-375,North America,PENDING,Bob Smith
+ORD-10308,2026-07-30,Jane Brown,jane.brown@example.com,USB-C Hub,Accessories,3,45,0.05,135,North America,Refunded,Alice Johnson
+ORD-10215,2026-08-04,laura wilson,laura.wilson_at_example.com,Mechanical Keyboard,Electronics,6,89.5,0.15,537,europe,PENDING,Alice Johnson
+ORD-10402,2026-03-11,JANE SMITH,jane.smith@example.com,Wireless Mouse,ELECTRONICS,1,$29.99,0.2,29.99,Europe,completed,Alice Johnson
+ORD-10142,2026/10/13,carlos doe,carlos.doe@example.com,Desk Mat,Office Supplies,12,19.99,0,275.86,Europe,Pending,
+ORD-10259,2026-01-17,Jessica White,jessica.white@example.com,Ergonomic Chair,Furniture,15,320,,4800,LATAM,Refunded,
+ORD-10191,2026-08-09,jane smith,jane.smith@example.com,Laptop Stand,Accessories,6,34,20%,234.6,latin america,COMPLETED,Bob Smith
+ORD-10179,2026-07-11,Sarah Doe,sarah.doe@example.com,Mech Keyboard,Electronics,2,89.5,15%,205.85,Asia-Pacific,Refunded,Evan Wright
+ORD-10085,11/28/2026,,,noise cancelling headphones,Audio,9,,0.2,0,europe,REFUNDED,Bob Smith
+ORD-10634,2025-05-05,Daniel Jackson,daniel.jackson@example.com,Mechanical Keyboard,electronics,-5,TBD,5,0,north america,cancelled,Fiona Gallagher
+ORD-10045,2026-03-31,SARAH ANDERSON,sarah.anderson@example.com,noise cancelling headphones,,0,TBD,,0,North America,COMPLETED,
+ORD-10302,2026-07-02,CHRIS SMITH,chris.smith@example.com,Webcam HD,Electronics,10,59.99,20%,599.9,APAC,PENDING,Alice Johnson
+ORD-10137,04-Mar-2025,Daniel Thomas,daniel.thomas@example.com,Bluetooth Speaker,Audio,9,75,10%,675,North America,refunded,Bob Smith
+ORD-10408,2025-03-29,Jane Thomas,jane.thomas@example.com,Noise Cancelling Headphones,Audio,8,199,0.15,1830.8,Europe,Cancelled,
+ORD-10469,2026-08-21,Emily Jackson,emily.jackson@example.com,27-inch Monitor,Electronics,9,249.99,0,2587.4,Asia-Pacific,UPDATED,
+ORD-10526,03/28/2025,CHRIS JACKSON,chris.jackson@example.com,noise cancelling headphones,Audio,1,199,0.15,228.85,,Pending,Fiona Gallagher
+ORD-10136,2025-04-29,Chris Jackson,,Ergonomic Chair,furniture,8,320,0.1,2944,north america,COMPLETED,Charlie Davis
+ORD-10602,2025-09-26,Chris Doe,,Noise Cancelling Headphones,Audio,10,TBD,20%,0,europe,Cancelled,
+ORD-10614,2026/07/01,Sarah Doe,sarah.doe@example.com,Wireless Mouse,electronics,14,29.99,,419.86,Asia-Pacific,Cancelled,"Prince, Diana"
+ORD-10296,2026-07-29,Jessica Smith,jessica.smith@example.com,Mechanical Keyboard,Electronics,-5,USD 89.50,5%,-447.5,Europe,completed,Diana Prince
+ORD-10622,2026-08-29,David Smith,david.smith@example.com,27-inch Monitor,Electronics,9,249.99,20,$2249.91,Asia-Pacific,pending,Diana Prince
+ORD-10273,2025-03-11,Laura Doe,laura.doe@example.com,USB-C Hub,ACCESSORIES,9,USD 45.00,0.2,405,Europe,completed,Charlie Davis
+ORD-10616,2025-02-07,Laura Anderson,laura.anderson@example.com,Webcam HD,electronics,7,$59.99,20,419.93,Europe,Cancelled,"Smith, Bob"
+ORD-10027,2025/10/14,Mei Taylor,mei.taylor@example.com,27-inch Monitor,Electronics,8,249.99,0.1,1999.92,Europe,,Evan Wright
+ORD-10184,,Laura Jackson,laura.jackson@example.com,Desk Mat,Office Supplies,7,19.99,1.5,139.93,Europe,Refunded,Evan Wright
+ORD-10419,2025/09/18,SARAH HARRIS,sarah.harris_at_example.com,Ergonomic Chair,Furniture,3,320,10,960,Asia-Pacific,Pending,Charlie Davis
+ORD-10217,2026-07-05,Mei Doe,mei.doe@example.com,Wireless Mouse,Electronics,3,29.99,5%,$89.97,Europe,REFUNDED,"Wright, Evan"
+ORD-10156,2025-06-19,jessica anderson,,27-inch Monitor,ELECTRONICS,10,249.99,,2499.9,Latin America,UPDATED,"Johnson, Alice"
+ORD-10548,07/01/2025,DAVID JACKSON,david.jackson@example.com,Noise Cancelling Headphones,Audio,1,USD 199.00,0.2,199,North America,completed,"Wright, Evan"
+ORD-10339,2025-11-03,Emily Thomas,emily.thomas@example.com,Wireless Mouse,ELECTRONICS,4,29.99,0.05,137.95,Latin America,Refunded,
+ORD-10487,2025-09-10,Carlos Garcia,carlos.garcia@example.com,USB-C Hub,,7,45,0.05,315,Europe,Cancelled,"Davis, Charlie"
+ORD-10289,2026/02/27,,,Mechanical Keyboard,Electronics,14,89.5,0,1253,North America,Pending,"Gallagher, Fiona"
+ORD-10044,2026-02-23,John Doe,,Ergonomic Chair,Furniture,,320,10,0,Latin America,Refunded,"Davis, Charlie"
+ORD-10070,2026-01-13,Daniel Brown,daniel.brown@example.com,Desk Mat,OFFICE SUPPLIES,0,19.99,0.2,0,APAC,Pending,Bob Smith
+ORD-10336,10/23/2026,Emily Jackson,emily.jackson@example.com,Ergonomic Chair,,15,$320.00,10%,4800,Europe,Refunded,Diana Prince
+ORD-10229,2025-09-08,David Harris,,Wireles Mouse,ELECTRONICS,3,29.99,,89.97,Latin America,,Bob Smith
+ORD-10383,2026-05-16,CARLOS CHEN,carlos.chen@example.com,Webcam HD,Electronics,2,$59.99,0.1,119.98,North America,PENDING,Charlie Davis
+ORD-10006,2025-07-02,Jane Garcia,jane.garcia@example.com,USB-C Hub,Accessories,,,20%,0,,Cancelled,
+ORD-10262,,Mei Chen,mei.chen@example.com,mechanical keyboard,Elec.,5,89.5,0,447.5,Asia-Pacific,Pending,Evan Wright
+ORD-10276,03/11/2026,David Chen,david.chen@example.com,Webcam HD,Electronics,3,$59.99,0.1,179.97,Latin America,PENDING,"Gallagher, Fiona"
+ORD-10250,2026-08-19,Jane Garcia,,desk mat,OFFICE SUPPLIES,,19.99,15%,0,Latin America,Refunded,"Smith, Bob"
+ORD-10551,2026-05-18,Chris Doe,chris.doe@example.com,bluetooth speaker,Audio,6,,20%,0,Europe,Pending,Bob Smith
+ORD-10443,2025-07-04,Daniel Garcia,daniel.garcia@example.com,Bluetooth Speaker,AUDIO,-2,75,20%,-172.5,,Pending,
+ORD-10118,2025-09-26,John Thomas,john.thomas@example.com,Webcam HD,Electronics,2,59.99,10%,137.98,Europe,Refunded,
+ORD-10617,2026-03-26,Chris Jackson,chris.jackson@example.com,USB-C Hub,Accessories,2,45,0.15,90,Latin America,REFUNDED,Charlie Davis
+ORD-10595,2026-08-31,Jessica Doe,jessica.doe@example.com,Desk Mat,OFFICE SUPPLIES,10,USD 19.99,,199.9,Latin America,REFUNDED,
+ORD-10318,2026-05-03,John Smith,john.smith@example.com,Laptop Stand,Accessories,13,34,0.2,442,North America,,Bob Smith
+ORD-10076,2026-09-09,DANIEL DOE,daniel.doe@example.com,Desk Mat,Office Supplies,15,19.99,0.2,299.85,Asia-Pacific,Refunded,
+ORD-10174,2026/04/11,John Garcia,john.garcia@example.com,Laptop Stand,accessories,6,34,,234.6,North America,Refunded,Bob Smith
+ORD-10570,2026-04-17,EMILY GARCIA,emily.garcia@example.com,27in Monitor,Electronics,7,$249.99,0,2012.42,North America,Pending,Bob Smith
+ORD-10052,03/30/2026,,,Laptop Stand,ACCESSORIES,10,34,5%,391,Europe,COMPLETED,Charlie Davis
+ORD-10378,2025-04-06,John Smith,john.smith@example.com,Wireless Mouse,Electronics,9,29.99,5%,269.91,LATAM,Pending,"Gallagher, Fiona"
+ORD-10587,2025/10/08,,,Bluetooth Speaker,Audio,7,75,0.1,$525.0,Latin America,Cancelled,
+ORD-10236,2025-12-30,CHRIS HARRIS,chris.harris@example.com,Ergonomic Chair,FURNITURE,8,320,0.15,2560,,Cancelled,Alice Johnson
+ORD-10301,2025-09-18,DANIEL DOE,daniel.doe@example.com,USB-C Hub,Accessories,6,45,0.15,310.5,,pending,Alice Johnson
+ORD-10502,2026-08-22,,,Wireless Mouse,Electronics,9,29.99,5%,,North America,Pending,Evan Wright
+ORD-10465,2025-10-12,LAURA ANDERSON,,Laptop Stand,Accessories,10,$34.00,,$340.0,APAC,Pending,
+ORD-10375,2026-12-02,Jane Anderson,jane.anderson@example.com,Laptop Stand,ACCESSORIES,0,34,1.5,0,north america,Cancelled,"Prince, Diana"
+ORD-10094,,Carlos Doe,carlos.doe@example.com,27-inch monitor,electronics,8,249.99,20%,1999.92,LATAM,REFUNDED,Evan Wright
+ORD-10327,2025/02/14,sarah doe,sarah.doe@example.com,Wireless Mouse,Electronics,9999,29.99,5%,299870.01,europe,,
+ORD-10332,2026-04-24,Emily Harris,emily.harris@example.com,Noise Cancelling Headphones,AUDIO,1,199,20%,228.85,europe,Cancelled,
+ORD-10540,2025-09-17,Carlos Anderson,carlos.anderson@example.com,Wireless Mouse,Electronics,9,$29.99,15%,$269.91,Latin America,Pending,Alice Johnson
+ORD-10149,2025-11-10,John Taylor,john.taylor@example.com,Ergonomic Chair,Furniture,6,$320.00,0.15,1920,north america,pending,
+ORD-10636,2026-08-08,Carlos Anderson,carlos.anderson@example.com,Noise Cancelling Headphones,Audio,9,$199.00,20%,1791,Latin America,CANCELLED,Alice Johnson
+ORD-10521,2025-10-17,Carlos Smith,carlos.smith@example.com,Mechanical Keyboard,ELECTRONICS,,89.5,1.5,0,North America,Refunded,Diana Prince
+ORD-10201,11/25/2025,Carlos White,carlos.white@example.com,Ergonomic Chair,Furniture,11,320,,3520,europe,completed,"Prince, Diana"
+ORD-10313,2025-01-06,Sarah Chen,sarah.chen@example.com,Ergonomic Chair,Furniture,-5,320,10,-1600,,Pending,
+ORD-10092,2025-09-03,David Thomas,david.thomas@example.com,Noise Cancelling Headphones,Audio,14,199,0.1,2786,LATAM,Pending,Alice Johnson
+ORD-10221,15-Aug-2026,David Anderson,david.anderson_at_example.com,Webcam HD,,12,59.99,10,$719.88,Latin America,Cancelled,Alice Johnson
+ORD-10029,,Daniel Taylor,daniel.taylor@example.com,desk mat,OFFICE SUPPLIES,8,19.99,0,159.92,Asia-Pacific,REFUNDED,
+ORD-10357,04/30/2025,Carlos Chen,carlos.chen@example.com,Mechanical Keyboard,Electronics,5,89.5,20%,447.5,Asia-Pacific,COMPLETED,Evan Wright
+ORD-10406,2026-01-08,Jane Brown,jane.brown@example.com,Laptop Stand,Accessories,0,34,0.1,0,Latin America,Pending,Evan Wright
+ORD-10483,2025-07-19,DAVID ANDERSON,david.anderson@example.com,Wireless Mouse,,1,-29.99,15,-29.99,North America,Completed,Diana Prince
+ORD-10281,2026-05-16,Carlos Wilson,carlos.wilson@example.com,Noise Cancelling Headphones,audio,13,199,,2975.05,Europe,Complted,
+ORD-10477,2025-03-21,John Brown,john.brown@example.com,mechanical keyboard,Electronics,13,89.5,0.2,1163.5,Latin America,CANCELLED,Charlie Davis
+ORD-10449,2026-10-28,Jessica Taylor,jessica.taylor@example.com,wireless mouse,Electronics,10,USD 29.99,5%,299.9,LATAM,Refunded,Diana Prince
+ORD-10323,2025-02-30,,,Bluetooth Speaker,Audio,1,,20%,$0.0,Latin America,Completed,Fiona Gallagher
+ORD-10183,2025-04-03,Mei White,mei.white@example.com,Laptop Stand,Accessories,3,34,0,102,,Completed,Charlie Davis
+ORD-10176,2025-02-14,LAURA BROWN,laura.brown@example.com,usb-c hub,,7,45,5%,362.25,Asia-Pacific,Pending,
+ORD-10400,2025-07-06,Michael Chen,michael.chen@example.com,Noise Cancelling Headphones,AUDIO,11,199,10,2517.35,North America,Refunded,Diana Prince
+ORD-10271,2026-09-04,Emily Brown,emily.brown_at_example.com,Mech Keyboard,electronics,3,-89.5,0,-268.5,,Refunded,"Johnson, Alice"
+ORD-10368,25-Feb-2025,,,USB-C Hub,Accessories,13,45,5,672.75,Asia-Pacific,Completed,Bob Smith
+ORD-10623,20-Feb-2026,Michael Thomas,michael.thomas_at_example.com,noise cancelling headphones,audio,8,,0.05,0,Latin America,Pending,Evan Wright
+ORD-10613,26-Aug-2025,Laura Doe,laura.doe@example.com,USB-C Hub,accessories,4,45,0,180,Asia-Pacific,Pending,Diana Prince
+ORD-10498,2026-06-21,John Smith,john.smith_at_example.com,Bluetooth Speaker,Audio,9999,75,,$749925.0,Asia-Pacific,completed,Fiona Gallagher
+ORD-10501,21-Dec-2025,Michael Jackson,michael.jackson@example.com,USB-C Hub,Accessories,0,45,15%,0,north america,,Charlie Davis
+ORD-10611,2026-07-31,,,Wireless Mouse,Electronics,15,29.99,0.1,449.85,Europe,Cancelled,Bob Smith
+ORD-10081,,Michael Thomas,michael.thomas@example.com,27-inch Monitor,ELECTRONICS,11,249.99,5%,2749.89,Europe,Pending,Alice Johnson
+ORD-10480,10/19/2026,jane harris,jane.harris@example.com,Laptop Stand,Accessories,7,34,15,273.7,latin america,Completed,"Smith, Bob"
+ORD-10345,2026-10-06,Carlos Smith,carlos.smith@example.com,Desk Mat,Office Supplies,9,$19.99,0.15,179.91,Europe,Completed,Alice Johnson
+ORD-10064,2026-01-18,John Anderson,john.anderson@example.com,Mechanical Keyboard,ELECTRONICS,14,89.5,,1440.95,Latin America,Refunded,"Smith, Bob"
+ORD-10062,2025-05-30,David Jackson,david.jackson@example.com,Desk Mat,office supplies,12,19.99,0.1,239.88,Europe,completed,Fiona Gallagher
+ORD-10279,2026-07-07,Jessica White,jessica.white@example.com,Desk Mat,Office Supplies,1,19.99,0.1,19.99,Asia-Pacific,Completed,
+ORD-10563,2026-03-30,Sarah Thomas,sarah.thomas@example.com,Bluetooth Speaker,Audio,6,75,,450,Europe,,Evan Wright
+ORD-10474,16-Nov-2025,Chris White,chris.white@example.com,Mechanical Keyboard,,7,89.5,0.2,626.5,Europe,Refunded,Charlie Davis
+ORD-10280,2026-01-01,john garcia,john.garcia@example.com,Mechanical Keyboard,Elec.,1,89.5,0.15,89.5,Latin America,Refunded,Charlie Davis
+ORD-10564,10-Apr-2025,JANE DOE,,Mech Keyboard,electronics,14,89.5,15%,1440.95,Latin America,Pending,
+ORD-10499,30-Apr-2025,Laura Taylor,laura.taylor@example.com,27-inch Monitor,Electronics,15,249.99,10,3749.85,Asia-Pacific,Completed,
+ORD-10187,2025-02-25,Chris Jackson,chris.jackson_at_example.com,Noise Cancelling Headphones,Audio,8,199,0.05,1592,Latin America,Cancelled,"Davis, Charlie"
+ORD-10009,02/25/2025,CARLOS SMITH,carlos.smith@example.com,Mechanical Keyboard,Electronics,4,USD 89.50,0.2,358,,Completed,"Smith, Bob"
+ORD-10086,2025-02-26,,,Wireless Mouse,ELECTRONICS,1,29.99,5%,34.49,,Completed,
+ORD-10494,2025-05-22,John Wilson,john.wilson@example.com,USB-C Hub,Accessories,7,45,0.2,$315.0,North America,Completed,"Gallagher, Fiona"
+ORD-10500,20-Jan-2025,carlos brown,carlos.brown@example.com,noise cancelling headphones,audio,4,199,0.2,796,Latin America,Cancelled,
+ORD-10471,05/13/2026,Emily Garcia,emily.garcia@example.com,Bluetooth Speaker,AUDIO,0,75,0.2,0,North America,Completed,Alice Johnson
+ORD-10569,2026/11/14,DANIEL SMITH,daniel.smith@example.com,27-inch monitor,Electronics,13,249.99,0,3249.87,North America,Cancelled,"Wright, Evan"
+ORD-10097,2025-11-19,SARAH HARRIS,sarah.harris@example.com,Mechanical Keyboard,Electronics,9,89.5,10,805.5,North America,CANCELLED,
+ORD-10344,2026/10/24,Jessica Anderson,jessica.anderson@example.com,Bluetooth Speaker,audio,7,75,,525,Europe,Completed,Alice Johnson
+ORD-10157,2026-07-25,Jane Harris,jane.harris@example.com,Ergonomic Chair,Furniture,4,$320.00,0.2,1472,Latin America,Cancelled,"Johnson, Alice"
+ORD-10630,2025-02-30,laura harris,laura.harris@example.com,Wireless Mouse,Electronics,1,29.99,0.2,34.49,North America,Refunded,Evan Wright
+ORD-10412,2025-11-11,Jane Chen,jane.chen@example.com,Noise Cancelling Headphones,Audio,3,199,0.2,597,Europe,Refunded,Fiona Gallagher
+ORD-10122,2025-03-30,john anderson,john.anderson@example.com,Bluetooth Speaker,Audio,12,,10,$0.0,EU,REFUNDED,Evan Wright
+ORD-10212,2026-12-02,carlos taylor,carlos.taylor@example.com,Wireless Mouse,Electronics,9,TBD,0.1,0,Latin America,Completed,Evan Wright
+ORD-10294,2026-01-15,Daniel Doe,daniel.doe@example.com,Noise Cancelling Headphones,Audio,3,199,0.05,597,Latin America,Cancelled,Diana Prince
+ORD-10388,2025-07-16,Mei Taylor,mei.taylor@example.com,Ergonomic Chair,Furniture,,320,0.2,0,north america,Cancelled,Bob Smith
+ORD-10488,2026-01-08,,,usb-c hub,Accessories,9,45,1.5,465.75,,cancelled,Fiona Gallagher
+ORD-10641,2025-09-01,Sarah Harris,sarah.harris@example.com,Noise Cancelling Headphones,Audio,10,USD 199.00,0.15,1990,Asia-Pacific,REFUNDED,
+ORD-10165,2025/08/15,Carlos Anderson,carlos.anderson@example.com,Bluetooth Speaker,Audio,11,75,0.2,825,Europe,Cancelled,Alice Johnson
+ORD-10490,2025-12-11,Jane Brown,jane.brown@example.com,USB-C Hub,Accessories,12,45,,621,Asia-Pacific,Cancelled,Diana Prince
+ORD-10370,2025-10-09,JESSICA ANDERSON,jessica.anderson@example.com,Ergonomic Chair,Furniture,2,$320.00,0.15,640,Latin America,PENDING,Alice Johnson
+ORD-10554,2026-01-26,Mei Smith,mei.smith_at_example.com,27-inch Monitor,electronics,4,249.99,,999.96,north america,Pending,Charlie Davis
+ORD-10235,04-Jan-2026,Michael Taylor,michael.taylor@example.com,Mechanical Keyboard,Electronics,3,89.5,20%,268.5,Latin America,Refunded,Diana Prince
+ORD-10511,2025-07-21,Jessica Harris,jessica.harris@example.com,Ergonomic Chair,FURNITURE,6,320,0.2,2208,North America,Completed,
+ORD-10180,2026-07-25,Emily White,emily.white@example.com,Noise Cancelling Headphones,Audio,4,199,10%,796,north america,Refunded,Evan Wright
+ORD-10557,2025-08-23,CHRIS BROWN,,Webcam HD,Electronics,15,59.99,1.5,1034.83,Europe,Completed,Bob Smith
+ORD-10309,2026-06-02,David Anderson,david.anderson@example.com,27-inch Monitor,electronics,-4,,,0,Asia-Pacific,REFUNDED,Alice Johnson
+ORD-10272,2026-11-07,JOHN JACKSON,,Wireless Mouse,electronics,3,29.99,0.05,89.97,Asia-Pacific,Cancelled,Evan Wright
+ORD-10647,2026-08-01,Chris Jackson,chris.jackson@example.com,Noise Cancelling Headphones,Audio,9,199,0.2,1791,europe,completed,Diana Prince
+ORD-10024,,Sarah Doe,sarah.doe@example.com,Mechanical Keyboard,Electronics,10,TBD,10,0,APAC,Completed,Evan Wright
+ORD-10421,2026-01-28,Laura Anderson,,USB-C Hub,Accessories,15,45,1.5,675,Asia-Pacific,completed,
+ORD-10293,08/20/2026,JESSICA SMITH,jessica.smith@example.com,Webcam HD,Electronics,2,59.99,0.05,119.98,Latin America,COMPLETED,Evan Wright
+ORD-10393,2025-09-09,CARLOS THOMAS,carlos.thomas@example.com,Wireles Mouse,Electronics,11,,0,0,APAC,Completed,
+ORD-10352,10/23/2025,Sarah Chen,sarah.chen@example.com,27-inch Monitor,Electronics,3,249.99,0.15,749.97,North America,Completed,
+ORD-10059,2025-05-21,David Smith,david.smith@example.com,ergonomic chair,Furniture,3,320,0.05,960,Europe,Completed,Fiona Gallagher
+ORD-10598,2025-01-06,Mei Garcia,,USB-C Hub,Accessories,13,45,,585,north america,Pending,Evan Wright
+ORD-10080,,Jane Anderson,jane.anderson@example.com,27-inch Monitor,Electronics,10,249.99,0,2874.88,Europe,COMPLETED,
+ORD-10266,2026-08-25,Michael Wilson,michael.wilson@example.com,noise cancelling headphones,Audio,2,199,15%,457.7,latin america,Refunded,"Smith, Bob"
+ORD-10322,2025-08-06,DANIEL TAYLOR,daniel.taylor@example.com,laptop stand,Accessories,-5,-34,,195.5,Europe,Cancelled,Charlie Davis
+ORD-10517,24-Oct-2026,JESSICA TAYLOR,jessica.taylor@example.com,Laptop Stand,Accessories,9,34,20,306,APAC,pending,Fiona Gallagher
+ORD-10584,2026-01-12,michael thomas,michael.thomas@example.com,Bluetooth Speaker,audio,10,75,0.1,750,LATAM,Cancelled,Diana Prince
+ORD-10093,2026-03-04,sarah anderson,sarah.anderson@example.com,Ergonomic Chair,Furniture,0,320,0.05,0,asia-pacific,refunded,Evan Wright
+ORD-10417,09/24/2025,David Smith,david.smith@example.com,Bluetooth Speaker,Audio,3,75,,225,,Cancelled,Bob Smith
+ORD-10515,03/19/2026,Jane Jackson,jane.jackson@example.com,27in Monitor,Electronics,9,249.99,10%,2249.91,,Pending,Bob Smith
+ORD-10468,21-Jan-2026,sarah garcia,sarah.garcia@example.com,USB-C Hub,Accessories,0,USD 45.00,5,0,LATAM,Pending,
+ORD-10148,2025-04-01,,,Webcam HD,electronics,1,USD 59.99,10,59.99,North America,pending,
+ORD-10252,06/02/2025,jessica jackson,,Noise Cancelling Headphones,Audio,1,199,0.2,199,europe,Completed,"Johnson, Alice"
+ORD-10213,2025-08-21,,,Laptop Stand,accessories,9,34,0.05,306,Asia-Pacific,Pending,Bob Smith
+ORD-10558,2025/07/25,,,Laptop Stand,Accessories,1,USD 34.00,0.05,39.1,Asia-Pacific,Pending,"Davis, Charlie"
+ORD-10331,2026/08/21,Michael Brown,michael.brown@example.com,Wireles Mouse,electronics,-5,USD 29.99,0.05,-149.95,Europe,Pending,"Davis, Charlie"
+ORD-10277,2026-11-26,Michael Thomas,michael.thomas@example.com,bluetooth speaker,AUDIO,13,75,0.1,975,Latin America,Cancelled,Evan Wright
+ORD-10394,2025-03-29,Jessica Harris,jessica.harris@example.com,Desk Mat,Office Supplies,2,19.99,0.2,39.98,APAC,REFUNDED,"Smith, Bob"
+ORD-10399,2025-08-18,Michael Smith,michael.smith@example.com,Wireles Mouse,ELECTRONICS,8,$29.99,,275.91,,PENDING,"Johnson, Alice"
+ORD-10430,2026-06-29,Sarah Harris,sarah.harris@example.com,27-inch Monitor,electronics,6,249.99,15,1499.94,,Refunded,Fiona Gallagher
+ORD-10390,2025-10-02,MICHAEL WILSON,,USB-C Hub,Accessories,4,-45,0,-180,North America,,
+ORD-10539,2026-09-11,Chris Chen,chris.chen@example.com,Desk Mat,Office Supplies,13,19.99,,$259.87,Europe,Completed,"Davis, Charlie"
+ORD-10013,15-Nov-2026,DAVID GARCIA,david.garcia@example.com,Mechanical Keyboard,,6,89.5,15%,537,Latin America,COMPLETED,
+ORD-10304,2025-12-08,,,Webcam HD,Electronics,8,59.99,20%,479.92,Europe,Completed,
+ORD-10529,2026-07-07,Laura Garcia,laura.garcia@example.com,Bluetooth Speaker,Audio,2,75,15,150,north america,cancelled,Fiona Gallagher
+ORD-10562,2026-02-23,,,desk mat,Office Supplies,14,TBD,,0,LATAM,,Bob Smith
+ORD-10525,06/16/2025,Jane Jackson,jane.jackson@example.com,Webcam HD,Electronics,2,TBD,0.15,0,Latin America,Completed,Charlie Davis
+ORD-10366,2026-09-08,Mei Garcia,,Noise Cancelling Headphones,Audio,8,199,0.1,1830.8,LATAM,cancelled,Fiona Gallagher
+ORD-10325,2025-10-15,Mei Chen,mei.chen_at_example.com,webcam hd,,3,59.99,10%,206.97,North America,COMPLETED,Evan Wright
+ORD-10261,24-Oct-2026,Jessica Harris,jessica.harris@example.com,Desk Mat,Office Supplies,5,19.99,0.1,99.95,,Cancelled,
+ORD-10573,09/13/2026,jane harris,jane.harris@example.com,Desk Mat,Office Supplies,4,19.99,0.1,79.96,Latin America,,Diana Prince
+ORD-10601,2025-08-07,Jessica Jackson,jessica.jackson@example.com,Ergonomic Chair,Furniture,-2,USD 320.00,0.2,-640,North America,Pending,Diana Prince
+ORD-10151,2026-09-30,Michael Thomas,michael.thomas@example.com,Mechanical Keyboard,Electronics,14,89.5,0.15,1253,asia-pacific,Refunded,Fiona Gallagher
+ORD-10435,2026-04-10,DAVID HARRIS,,Noise Cancelling Headphones,,5,$199.00,10%,995,North America,Pending,Bob Smith
+ORD-10604,2026-10-07,David Taylor,david.taylor@example.com,Noise Cancelling Headphones,Audio,-5,199,0.2,-995,Latin America,Pending,Bob Smith
+ORD-10454,07/09/2026,John Harris,john.harris@example.com,Laptop Stand,Accessories,-4,USD 34.00,5,-136,North America,Cancelled,Evan Wright
+ORD-10107,2026-09-18,Jane Anderson,jane.anderson@example.com,Laptop Stand,Accessories,2,34,20%,68,Latin America,Refunded,Diana Prince
+ORD-10371,20-Feb-2026,John Thomas,john.thomas@example.com,desk mat,Office Supplies,14,$19.99,0.05,279.86,north america,PENDING,
+ORD-10238,2026-08-01,Carlos Jackson,carlos.jackson@example.com,Laptop Stand,ACCESSORIES,14,$34.00,0.2,547.4,Asia-Pacific,CANCELLED,Alice Johnson
+ORD-10514,2026-02-21,jessica garcia,jessica.garcia@example.com,Laptop Stand,Accessories,11,34,1.5,374,Europe,Cancelled,
+ORD-10025,2025-07-23,mei garcia,mei.garcia@example.com,Bluetooth Speaker,AUDIO,11,75,15%,948.75,North America,REFUNDED,Charlie Davis
+ORD-10300,2026-10-07,Jane Taylor,jane.taylor_at_example.com,Desk Mat,Office Supplies,7,19.99,0,139.93,North America,Refunded,Diana Prince
+ORD-10479,2025-01-06,Sarah Wilson,sarah.wilson@example.com,Wireles Mouse,Electronics,6,29.99,,206.93,Asia-Pacific,Refunded,Charlie Davis
+ORD-10482,2026-03-24,Jessica Chen,jessica.chen@example.com,Webcam HD,Electronics,-3,59.99,0.2,-179.97,Europe,Pending,"Johnson, Alice"
+ORD-10549,2025-11-10,Laura Harris,laura.harris_at_example.com,USB-C Hub,accessories,14,45,0.1,630,Europe,Pending,"Prince, Diana"
+ORD-10083,08/05/2026,Sarah Brown,sarah.brown@example.com,Webcam HD,Electronics,3,59.99,,206.97,North America,Pending,Charlie Davis
+ORD-10571,2026-11-24,john jackson,john.jackson_at_example.com,USB-C Hub,Accessories,2,45,0.05,90,Asia-Pacific,pending,Fiona Gallagher
+ORD-10358,2025/08/03,Chris Chen,chris.chen@example.com,wireless mouse,Electronics,7,29.99,10,209.93,Europe,pending,
+ORD-10582,2025-03-13,Daniel Doe,daniel.doe@example.com,USB-C Hub,accessories,13,,0.05,0,North America,COMPLETED,
+ORD-10381,2025-01-06,,,wireless mouse,Electronics,9,USD 29.99,0.15,310.4,north america,cancelled,Diana Prince
+ORD-10522,2025-03-16,,,Webcam HD,Electronics,1,59.99,0.1,59.99,Europe,Cancelled,Fiona Gallagher
+ORD-10102,2026-07-13,Daniel Doe,daniel.doe@example.com,Desk Mat,Office Supplies,11,19.99,10%,219.89,Asia-Pacific,Refunded,Alice Johnson
+ORD-10380,2025-04-26,Carlos Wilson,carlos.wilson@example.com,Laptop Stand,Accessories,4,,,0,North America,REFUNDED,Alice Johnson
+ORD-10077,,Laura Taylor,laura.taylor@example.com,Wireless Mouse,Electronics,4,29.99,10%,119.96,LATAM,PENDING,"Gallagher, Fiona"
+ORD-10389,07/14/2025,Chris Jackson,chris.jackson@example.com,USB-C Hub,Accessories,4,45,0.05,180,North America,Refunded,Fiona Gallagher
+ORD-10472,2026-07-21,john white,john.white@example.com,Ergonomic Chair,furniture,7,320,5,2240,North America,Completed,"Prince, Diana"
+ORD-10407,2026-11-30,Jessica Taylor,,Wireless Mouse,ELECTRONICS,-3,29.99,5%,-103.47,Europe,Refunded,Charlie Davis
+ORD-10292,2026-11-21,sarah chen,sarah.chen@example.com,Laptop Stand,Accessories,14,34,20%,476,Europe,PENDING,Charlie Davis
+ORD-10283,13-Jun-2026,laura jackson,laura.jackson@example.com,Desk Mat,Office Supplies,10,19.99,0.05,199.9,Asia-Pacific,pending,Fiona Gallagher
+ORD-10561,09-Jul-2026,Chris Brown,chris.brown@example.com,Webcam HD,Electronics,6,59.99,0.2,413.93,europe,Pending,Fiona Gallagher
+ORD-10442,2025-06-12,Daniel Wilson,daniel.wilson@example.com,Mechanical Keyboard,Electronics,8,89.5,15,716,Asia-Pacific,Completed,Fiona Gallagher
+ORD-10113,2025-10-18,Laura Brown,laura.brown@example.com,wireless mouse,Electronics,-1,29.99,,-29.99,Latin America,refunded,Fiona Gallagher
+ORD-10533,26-May-2025,sarah doe,sarah.doe@example.com,USB-C Hub,Accessories,12,TBD,15%,0,EU,Pending,Evan Wright
+ORD-10141,02/21/2026,Daniel Anderson,daniel.anderson@example.com,Laptop Stand,Accessories,3,34,,117.3,north america,REFUNDED,
+ORD-10247,01/26/2025,Laura Wilson,laura.wilson_at_example.com,Ergonomic Chair,Furniture,0,320,0.1,0,North America,Pending,Fiona Gallagher
+ORD-10146,07/27/2026,Michael Garcia,michael.garcia@example.com,27-inch Monitor,Elec.,5,249.99,0,1249.95,North America,Pending,Fiona Gallagher
+ORD-10284,2025-03-07,Chris Taylor,chris.taylor@example.com,Bluetooth Speaker,AUDIO,5,75,20%,375,Latin America,completed,"Davis, Charlie"
+ORD-10464,2026-01-24,Michael White,michael.white@example.com,27-inch Monitor,Electronics,14,,0.15,0,Asia-Pacific,PENDING,Fiona Gallagher
+ORD-10361,02/16/2026,Michael Doe,michael.doe@example.com,27-inch Monitor,Electronics,4,249.99,15%,999.96,North America,UPDATED,Fiona Gallagher
+ORD-10111,,Daniel Garcia,daniel.garcia@example.com,Webcam HD,ELECTRONICS,4,59.99,0.05,275.95,Latin America,Cancelled,Diana Prince
+ORD-10182,2026-05-22,Sarah Garcia,sarah.garcia@example.com,Bluetooth Speaker,Audio,11,75,0.1,825,,Refunded,Bob Smith
+ORD-10091,2025-07-15,Chris Garcia,chris.garcia_at_example.com,Mechanical Keyboard,Electronics,14,,0,0,Europe,Completed,Diana Prince
+ORD-10206,2026-08-08,SARAH CHEN,sarah.chen@example.com,Desk Mat,Office Supplies,5,19.99,20,114.94,North America,Cancelled,Diana Prince
+ORD-10171,2026-08-03,emily thomas,emily.thomas@example.com,Webcam HD,Elec.,8,59.99,0.2,551.91,north america,Completed,
+ORD-10110,23-Dec-2025,Jane Jackson,jane.jackson@example.com,27-inch Monitor,Electronics,3,249.99,10,749.97,North America,Cancelled,Bob Smith
+ORD-10233,14-Oct-2026,MICHAEL GARCIA,michael.garcia@example.com,Bluetooth Speaker,,11,75,,948.75,Latin America,Cancelled,"Wright, Evan"
+ORD-10057,2025-02-30,Jane White,jane.white_at_example.com,Desk Mat,Office Supplies,,19.99,5,$0.0,APAC,Completed,Diana Prince
+ORD-10405,2026-02-01,LAURA HARRIS,laura.harris@example.com,desk mat,OFFICE SUPPLIES,5,19.99,1.5,99.95,North America,,"Davis, Charlie"
+ORD-10242,2025-04-11,Carlos Jackson,carlos.jackson@example.com,wireless mouse,ELECTRONICS,,29.99,,$0.0,North America,COMPLETED,"Wright, Evan"
+ORD-10088,2026-07-12,chris wilson,chris.wilson@example.com,mechanical keyboard,Electronics,15,USD 89.50,0.05,1543.87,,Completed,
+ORD-10347,07/02/2026,Michael Smith,michael.smith_at_example.com,Laptop Stand,ACCESSORIES,4,34,0.2,156.4,North America,Cancelled,"Wright, Evan"
+ORD-10098,,CHRIS ANDERSON,chris.anderson@example.com,Desk Mat,office supplies,7,19.99,10%,139.93,,Pending,"Gallagher, Fiona"
+ORD-10589,2026-11-26,,,Desk Mat,OFFICE SUPPLIES,13,USD 19.99,20,259.87,Europe,Completed,Bob Smith
+ORD-10117,25-Feb-2025,,,27-inch Monitor,Electronics,9999,,0.2,0,,Pending,"Johnson, Alice"
+ORD-10202,20-Oct-2026,Carlos Jackson,carlos.jackson@example.com,Noise Cancelling Headphones,Audio,15,USD 199.00,0,2985,Asia-Pacific,Refunded,"Gallagher, Fiona"
+ORD-10600,2025-09-27,Carlos Brown,,27-inch Monitor,Electronics,1,249.99,0.2,249.99,Asia-Pacific,,
+ORD-10324,2025-05-07,Chris Harris,chris.harris@example.com,Wireles Mouse,ELECTRONICS,13,29.99,,389.87,asia-pacific,Cancelled,Bob Smith
+ORD-10194,20-Jun-2026,Michael Anderson,michael.anderson@example.com,Desk Mat,Office Supplies,4,$19.99,10%,91.95,Latin America,Refunded,Bob Smith
+ORD-10237,10/08/2026,Carlos Smith,carlos.smith@example.com,bluetooth speaker,Audio,8,75,,600,Asia-Pacific,Cancled,Alice Johnson
+ORD-10444,01/29/2026,CHRIS SMITH,,Mechanical Keyboard,ELECTRONICS,2,89.5,0.2,179,europe,Refunded,Charlie Davis
+ORD-10214,2025-03-11,mei smith,mei.smith@example.com,Wireless Mouse,Electronics,15,$29.99,15%,449.85,Europe,COMPLETED,Alice Johnson
+ORD-10129,2025-11-23,JOHN TAYLOR,john.taylor@example.com,Bluetooth Speaker,Audio,14,$75.00,10,1050,,pending,Evan Wright
+ORD-10455,2026-06-16,Chris Jackson,chris.jackson@example.com,Wireless Mouse,Electronics,5,29.99,0.2,149.95,,Cancelled,"Wright, Evan"
+ORD-10512,29-Oct-2026,Sarah Chen,sarah.chen@example.com,Laptop Stand,accessories,-1,,0.1,0,north america,Pending,
+ORD-10541,2025-11-10,Mei Smith,mei.smith@example.com,USB-C Hub,Accessories,8,USD 45.00,10,414,APAC,Pending,Evan Wright
+ORD-10577,03-May-2026,Daniel Anderson,daniel.anderson@example.com,USB-C Hub,Accessories,10,45,20,450,Latin America,Cancelled,
+ORD-10556,2025-07-07,michael chen,michael.chen@example.com,Webcam HD,,7,$59.99,,419.93,North America,refunded,Evan Wright
+ORD-10550,2026/07/05,Jane Taylor,jane.taylor@example.com,Bluetooth Speaker,Audio,9999,,,0,Latin America,Completed,Alice Johnson
+ORD-10647,2026-08-01,Chris Jackson,chris.jackson@example.com,Noise Cancelling Headphones,Audio,9,199,0.2,1791,europe,UPDATED,Diana Prince
+ORD-10297,2025-02-30,Jane Thomas,,Noise Cancelling Headphones,Audio,8,199,0,1830.8,Asia-Pacific,,Fiona Gallagher
+ORD-10226,2025-06-19,Chris Brown,chris.brown@example.com,Noise Cancelling Headphones,Audio,14,TBD,0.1,0,EU,Completed,
+ORD-10606,2025-09-18,David Smith,david.smith@example.com,wireless mouse,Electronics,8,29.99,1.5,239.92,Asia-Pacific,refunded,Alice Johnson
+ORD-10391,2026-09-19,John Garcia,john.garcia@example.com,Laptop Stand,Accessories,13,34,20,442,Asia-Pacific,Pending,
+ORD-10090,10/21/2026,Daniel Anderson,daniel.anderson@example.com,USB-C Hub,Accessories,13,45,0.15,$585.0,Latin America,Pending,Charlie Davis
+ORD-10359,2025-08-06,john chen,john.chen@example.com,Webcam HD,Electronics,2,59.99,0.1,119.98,North America,Refunded,"Johnson, Alice"
+ORD-10555,2026-10-04,Carlos Chen,,Webcam HD,Electronics,1,59.99,0.15,68.99,Europe,PENDING,"Johnson, Alice"
+ORD-10396,11/15/2026,Laura Taylor,laura.taylor@example.com,Noise Cancelling Headphones,AUDIO,15,-199,10,-2985,APAC,Refunded,
+ORD-10427,2026-05-22,john garcia,john.garcia@example.com,Mechanical Keyboard,Electronics,5,89.5,5%,514.62,europe,Cancelled,Diana Prince
+ORD-10552,2026-01-22,JOHN JACKSON,john.jackson@example.com,Laptop Stand,Accessories,14,34,,476,Asia-Pacific,Pending,"Gallagher, Fiona"
+ORD-10586,2026-06-08,John Wilson,john.wilson@example.com,Webcam HD,Electronics,,59.99,10%,0,North America,Completed,"Wright, Evan"
+ORD-10020,04/20/2025,Sarah Brown,sarah.brown@example.com,Ergonomic Chair,Furniture,9,320,1.5,3312,Latin America,Refunded,
+ORD-10015,2025-04-16,Daniel Thomas,daniel.thomas@example.com,27-inch Monitor,Electronics,12,,20,0,Europe,Completed,
+ORD-10253,2026-04-01,emily thomas,emily.thomas@example.com,Mechanical Keyboard,Electronics,7,USD 89.50,0.2,626.5,LATAM,REFUNDED,Evan Wright
+ORD-10239,14-Jan-2026,david chen,david.chen@example.com,Wireless Mouse,ELECTRONICS,,29.99,0.15,0,latin america,Refunded,Bob Smith
+ORD-10329,2025-05-11,Jessica Doe,,Wireless Mouse,ELECTRONICS,4,USD 29.99,5,137.95,Latin America,Refunded,"Wright, Evan"
+ORD-10121,2025-06-03,John White,john.white@example.com,27-inch Monitor,,6,249.99,5%,1724.93,europe,Completed,Alice Johnson
+ORD-10333,2025-03-17,DANIEL SMITH,daniel.smith@example.com,noise cancelling headphones,AUDIO,3,199,0.05,597,Asia-Pacific,pending,"Johnson, Alice"
+ORD-10286,2026/05/28,Daniel Garcia,daniel.garcia@example.com,Laptop Stand,Accessories,6,34,20%,204,Europe,PENDING,
+ORD-10334,2025-04-14,Carlos Brown,,27-inch Monitor,Electronics,,-249.99,1.5,0,Latin America,COMPLETED,
+ORD-10043,,DANIEL ANDERSON,daniel.anderson@example.com,Mechanical Keyboard,Electronics,-3,89.5,0,-268.5,Asia-Pacific,Pending,Fiona Gallagher
+ORD-10197,2026-04-27,David Thomas,david.thomas@example.com,27-inch Monitor,Electronics,12,$249.99,10%,3449.86,Latin America,Cancelled,
+ORD-10346,12/18/2025,SARAH THOMAS,sarah.thomas@example.com,USB-C Hub,ACCESSORIES,4,45,0.15,180,Asia-Pacific,Pending,"Wright, Evan"
+ORD-10034,2025-11-19,Jane Thomas,,Ergonomic Chair,Furniture,8,320,10,2560,Asia-Pacific,Cancelled,
+ORD-10251,2026-04-07,Michael Harris,michael.harris@example.com,Bluetooth Speaker,Audio,4,75,1.5,300,North America,Pending,
+ORD-10228,11/06/2026,John Harris,john.harris@example.com,27-inch Monitor,Electronics,3,249.99,0.2,862.47,north america,Cancelled,"Davis, Charlie"
+ORD-10453,2025-04-27,john taylor,john.taylor@example.com,mechanical keyboard,Electronics,1,USD 89.50,0,89.5,europe,Pending,"Wright, Evan"
+ORD-10507,07/01/2026,Jessica Jackson,jessica.jackson_at_example.com,Webcam HD,Electronics,,59.99,0,0,,Cancelled,
+ORD-10559,2026-07-02,Mei Brown,,Mechanical Keyboard,ELECTRONICS,7,$89.50,0.05,626.5,North America,COMPLETED,Diana Prince
+ORD-10413,2026/09/28,Jane Smith,jane.smith@example.com,Bluetooth Speaker,Audio,9,75,0.2,$675.0,North America,refunded,
+ORD-10486,2025-06-27,john taylor,john.taylor@example.com,Bluetooth Speaker,Audio,15,75,10,1125,Asia-Pacific,Completed,Alice Johnson
+ORD-10431,2025-07-11,Jessica Brown,jessica.brown@example.com,Wireles Mouse,Electronics,-5,29.99,0,-172.44,Latin America,REFUNDED,Alice Johnson
+ORD-10509,2025-10-26,Mei Brown,mei.brown@example.com,Laptop Stand,Accessories,-3,34,0.05,-102,APAC,UPDATED,Fiona Gallagher
+ORD-10147,2025-06-04,,,Bluetooth Speaker,Audio,2,75,10%,172.5,Asia-Pacific,Completed,
+ORD-10291,2025-08-18,John White,john.white@example.com,Desk Mat,Office Supplies,5,19.99,1.5,99.95,Europe,COMPLETED,Evan Wright
+ORD-10478,2025-11-27,Emily Harris,emily.harris@example.com,27-inch Monitor,Electronics,4,,,0,europe,REFUNDED,"Prince, Diana"
+ORD-10311,2026-06-25,,,27-inch Monitor,Electronics,13,$249.99,0.05,3737.35,APAC,Cancelled,
+ORD-10017,12/20/2025,Emily Thomas,emily.thomas@example.com,Bluetooth Speaker,Audio,13,75,10,975,Asia-Pacific,Cancelled,Fiona Gallagher
+ORD-10159,2026-11-20,Jessica Jackson,jessica.jackson@example.com,desk mat,Office Supplies,7,$19.99,0.2,160.92,Europe,Pending,"Smith, Bob"
+ORD-10244,,,,desk mat,Office Supplies,10,19.99,,229.88,APAC,COMPLETED,Fiona Gallagher
+ORD-10067,2026-03-22,John Smith,john.smith@example.com,USB-C Hub,Accessories,1,45,0.1,45,Asia-Pacific,Completed,Fiona Gallagher
+ORD-10360,01/08/2025,john smith,john.smith@example.com,Ergonomic Chair,Furniture,7,320,15%,$2240.0,Asia-Pacific,Cancelled,Diana Prince
+ORD-10646,2026/06/27,Carlos Jackson,carlos.jackson_at_example.com,Wireless Mouse,Electronics,4,29.99,20,119.96,Asia-Pacific,Cancelled,Fiona Gallagher
+ORD-10505,2026-01-15,,,Ergonomic Chiar,Furniture,3,320,10,1104,APAC,Completed,Bob Smith
+ORD-10473,2025-01-25,MEI WILSON,mei.wilson@example.com,Webcam HD,Electronics,2,59.99,20%,119.98,,PENDING,
+ORD-10409,2026-04-30,Sarah Doe,sarah.doe@example.com,usb-c hub,ACCESSORIES,5,USD 45.00,0.15,258.75,Europe,cancelled,"Johnson, Alice"
+ORD-10590,2026-10-28,Laura Thomas,laura.thomas@example.com,Wireless Mouse,Electronics,-5,29.99,15%,-149.95,,Cancelled,Evan Wright
+ORD-10433,2026-05-25,Laura Chen,laura.chen@example.com,Mechanical Keyboard,Electronics,9,USD 89.50,0.2,805.5,Europe,Cancelled,Diana Prince
+ORD-10432,06/21/2025,Jane Smith,jane.smith@example.com,Noise Cancelling Headphones,Audio,6,199,0.2,1194,LATAM,COMPLETED,Diana Prince
+ORD-10485,07-Dec-2025,emily chen,emily.chen@example.com,Noise Cancelling Headphones,Audio,2,199,10,398,APAC,REFUNDED,"Wright, Evan"
+ORD-10152,2026-11-19,Jane Harris,,ergonomic chair,Furniture,4,320,1.5,1472,Asia-Pacific,Completed,Alice Johnson
+ORD-10328,2025-01-25,Carlos Anderson,carlos.anderson@example.com,Noise Cancelling Headphones,audio,10,199,20,1990,,Completed,Diana Prince
+ORD-10257,2026-10-11,,,Noise Cancelling Headphones,Audio,10,$199.00,5,1990,Asia-Pacific,Completed,
+ORD-10312,2025-04-06,David White,,Ergonomic Chair,Furniture,9999,320,0.1,3199680,Asia-Pacific,CANCELLED,Fiona Gallagher
+ORD-10305,2026-04-30,Laura Garcia,,Laptop Stand,Accessories,11,34,20%,374,Europe,Refunded,Fiona Gallagher
+ORD-10414,2026-04-21,Carlos Chen,carlos.chen@example.com,27-inch Monitor,Elec.,7,249.99,0.15,1749.93,,Pending,Evan Wright
+ORD-10134,08/15/2026,carlos wilson,carlos.wilson_at_example.com,Wireless Mouse,ELECTRONICS,7,29.99,0,241.42,Asia-Pacific,Refunded,
+ORD-10032,2025-05-26,Michael Taylor,michael.taylor@example.com,Desk Mat,Office Supplies,8,19.99,20%,$159.92,Asia-Pacific,COMPLETED,Fiona Gallagher
+ORD-10459,2025/06/03,John Smith,john.smith@example.com,Ergonomic Chair,Furniture,11,320,0,3520,North America,Pending,Evan Wright
+ORD-10162,10/21/2025,Michael Doe,michael.doe@example.com,Wireless Mouse,Electronics,4,29.99,10%,$119.96,Asia-Pacific,Completed,Diana Prince
+ORD-10340,2025-08-03,Daniel Doe,daniel.doe@example.com,Wireless Mouse,electronics,13,29.99,15,389.87,Asia-Pacific,Completed,Bob Smith
+ORD-10287,2026-08-27,Daniel Anderson,daniel.anderson@example.com,Desk Mat,Office Supplies,12,19.99,0.2,239.88,North America,Completed,Fiona Gallagher
+ORD-10249,2026-09-23,Sarah Thomas,sarah.thomas@example.com,Webcam HD,ELECTRONICS,-2,$59.99,15%,-119.98,,Pending,Bob Smith
+ORD-10635,2025-01-31,CHRIS THOMAS,chris.thomas@example.com,27-inch Monitor,Electronics,12,249.99,20%,2999.88,Latin America,cancelled,"Johnson, Alice"
+ORD-10593,2026-02-09,Chris Wilson,chris.wilson@example.com,Mech Keyboard,Electronics,12,89.5,5,1235.1,LATAM,Completed,Charlie Davis
+ORD-10002,2025-10-12,EMILY SMITH,emily.smith@example.com,Bluetooth Speaker,Audio,15,75,15%,1293.75,Europe,Completed,Charlie Davis
+ORD-10208,08/09/2026,daniel thomas,daniel.thomas@example.com,USB-C Hub,Accessories,9,45,10,465.75,EU,,"Wright, Evan"
+ORD-10631,2025-09-29,Carlos Doe,carlos.doe@example.com,Webcam HD,Electronics,7,59.99,0,419.93,Asia-Pacific,REFUNDED,Fiona Gallagher
+ORD-10580,2026-01-27,Laura Jackson,laura.jackson@example.com,Laptop Stand,Accessories,1,34,,34,,Cancelled,Diana Prince
+ORD-10265,2026-09-12,John Garcia,john.garcia@example.com,Noise Cancelling Headphones,Audio,8,USD 199.00,0.15,1830.8,Latin America,cancelled,Fiona Gallagher
+ORD-10275,2026/05/03,EMILY BROWN,emily.brown@example.com,Webcam HD,ELECTRONICS,10,-59.99,10,-599.9,,,Evan Wright
+ORD-10071,2025-05-08,david brown,david.brown@example.com,Ergonomic Chair,Furniture,3,320,5%,1104,Europe,pending,Evan Wright
+ORD-10445,26-Jun-2026,Sarah Smith,sarah.smith@example.com,27-inch monitor,ELECTRONICS,13,249.99,5%,3249.87,asia-pacific,refunded,Bob Smith
+ORD-10572,2026-10-18,Chris Taylor,chris.taylor@example.com,Laptop Stand,ACCESSORIES,15,34,20%,$510.0,North America,REFUNDED,Fiona Gallagher
+ORD-10099,2026-01-05,,,laptop stand,ACCESSORIES,9,34,0,306,,Completed,
+ORD-10585,2026-02-20,,,Mech Keyboard,Electronics,14,89.5,0.2,1253,,Completed,Bob Smith
+ORD-10022,2026-08-13,John Anderson,john.anderson@example.com,Webcam HD,Electronics,5,59.99,0.1,299.95,Latin America,Refunded,Evan Wright
+ORD-10415,2025-02-30,Sarah White,sarah.white@example.com,Wireles Mouse,Electronics,0,29.99,,$0.0,Europe,Completed,Bob Smith
+ORD-10518,17-Feb-2025,Chris Chen,chris.chen@example.com,Bluetooth Speaker,AUDIO,9,75,,675,North America,,
+ORD-10150,29-Oct-2026,chris garcia,,Wireles Mouse,Electronics,7,29.99,0.05,209.93,Europe,,"Gallagher, Fiona"
+ORD-10355,14-Jan-2025,Mei Chen,mei.chen@example.com,Webcam HD,Electronics,7,USD 59.99,1.5,482.92,North America,pending,Diana Prince
+ORD-10645,2026-01-29,Daniel White,daniel.white@example.com,Noise Cancelling Headphones,Audio,12,199,0,2388,Europe,Cancelled,Fiona Gallagher
+ORD-10053,2025-05-03,mei thomas,mei.thomas@example.com,Ergonomic Chair,Furniture,7,320,,2576,Asia-Pacific,Refunded,Diana Prince
+ORD-10199,04/04/2025,EMILY GARCIA,emily.garcia@example.com,Ergonomic Chair,furniture,9999,$320.00,20,3679632,EU,Refunded,
+ORD-10123,2026-11-05,Mei Chen,mei.chen@example.com,Webcam HD,Electronics,2,59.99,0.2,119.98,Latin America,Cancelled,"Gallagher, Fiona"
+ORD-10204,2025-07-04,Daniel Anderson,daniel.anderson@example.com,Noise Cancelling Headphones,Audio,11,199,10,$2189.0,Europe,Cancelled,Diana Prince
+ORD-10068,2025-03-20,,,Laptop Stand,Accessories,7,,0.1,0,latin america,Cancelled,
+ORD-10224,2025-03-11,Daniel White,daniel.white_at_example.com,Noise Cancelling Headphones,AUDIO,6,$199.00,,1194,Latin America,Completed,"Prince, Diana"
+ORD-10128,2025-09-09,Jessica Thomas,,Webcam HD,Electronics,13,59.99,0.15,779.87,Asia-Pacific,Refunded,Evan Wright
+ORD-10140,12/06/2025,John Chen,john.chen@example.com,Noise Cancelling Headphones,Audio,2,-199,0.1,-398,Latin America,Cancled,
+ORD-10418,2025-03-17,carlos smith,carlos.smith@example.com,Desk Mat,OFFICE SUPPLIES,10,19.99,,199.9,North America,Cancelled,
+ORD-10219,2025-06-13,Chris Doe,chris.doe@example.com,USB-C Hub,Accessories,5,45,20,258.75,Asia-Pacific,Completed,"Smith, Bob"
+ORD-10547,2025-03-07,Mei Brown,mei.brown@example.com,USB-C Hub,Accessories,6,45,,270,Latin America,Refunded,
+ORD-10158,30-Dec-2025,David White,,USB-C Hub,Accessories,4,45,,180,latin america,Pending,
+ORD-10095,30-May-2026,Carlos Thomas,,Mechanical Keyboard,,13,89.5,0.15,1338.02,Latin America,Pending,Alice Johnson
+ORD-10256,2025-09-04,John Chen,john.chen@example.com,Laptop Stand,Accessories,8,USD 34.00,5,312.8,Latin America,Pending,"Prince, Diana"
+ORD-10040,2025-09-18,Carlos Doe,carlos.doe@example.com,Ergonomic Chair,Furniture,7,320,0.1,2576,Europe,REFUNDED,Diana Prince
+ORD-10131,2025-11-28,Michael Harris,,Ergonomic Chair,Furniture,2,320,0.05,736,Latin America,Refunded,Bob Smith
+ORD-10336,10/23/2026,Emily Jackson,emily.jackson@example.com,Ergonomic Chair,,15,$320.00,10%,4800,Europe,UPDATED,Diana Prince
+ORD-10190,2025-01-21,Emily Garcia,emily.garcia@example.com,Ergonomic Chair,Furniture,12,320,0.2,3840,Asia-Pacific,Pending,Fiona Gallagher
+ORD-10403,2026-05-11,Emily Smith,emily.smith_at_example.com,Noise Cancelling Headphones,Audio,6,-199,5,-1373.1,Asia-Pacific,Completed,"Smith, Bob"
+ORD-10039,2025-04-13,Mei Taylor,mei.taylor_at_example.com,Wireles Mouse,Electronics,13,29.99,0.2,389.87,Latin America,Pending,"Wright, Evan"
+ORD-10243,2025/07/09,mei brown,mei.brown@example.com,Desk Mat,Office Supplies,6,19.99,15,119.94,North America,Cancelled,
+ORD-10354,03/20/2026,Jessica Doe,,Laptop Stand,Accessories,8,34,0.2,272,LATAM,Pending,"Smith, Bob"
+ORD-10504,2025-01-04,Emily Jackson,,Bluetooth Speaker,Audio,3,75,5%,225,Latin America,Cancelled,Bob Smith
+ORD-10160,2025-11-26,Chris Thomas,chris.thomas@example.com,Laptop Stand,Accessories,10,34,15,391,Asia-Pacific,pending,Evan Wright
+ORD-10395,2025-05-31,David Wilson,david.wilson@example.com,Mechanical Keyboard,Electronics,2,89.5,0,179,North America,Pending,Charlie Davis
+ORD-10538,04/14/2025,Jessica Wilson,jessica.wilson@example.com,laptop stand,Accessories,9,34,20%,306,North America,Completed,
+ORD-10241,,Chris Harris,chris.harris@example.com,Laptop Stand,Accessories,4,34,10%,136,Asia-Pacific,,Alice Johnson
+ORD-10014,2025-05-14,David Brown,david.brown@example.com,wireless mouse,Electronics,3,29.99,,89.97,Europe,,
+ORD-10476,2026-05-21,David Chen,david.chen@example.com,Bluetooth Speaker,audio,8,75,0.05,600,Asia-Pacific,Refunded,
+ORD-10597,10/09/2025,Chris White,chris.white_at_example.com,bluetooth speaker,Audio,8,75,0.1,600,Asia-Pacific,Pending,"Johnson, Alice"
+ORD-10315,10-Jun-2026,jane chen,jane.chen@example.com,Ergonomic Chair,Furniture,10,320,5%,3200,Asia-Pacific,,"Prince, Diana"
+ORD-10362,02/14/2026,,,Desk Mat,Office Supplies,4,19.99,,79.96,,,Fiona Gallagher
+ORD-10591,2025-10-27,Carlos Jackson,carlos.jackson@example.com,Mechanical Keyboard,Electronics,13,89.5,5%,1338.02,Asia-Pacific,Pending,Evan Wright
+ORD-10321,2026-04-02,carlos white,carlos.white@example.com,USB-C Hub,Accessories,1,$45.00,1.5,$45.0,Asia-Pacific,PENDING,
+ORD-10565,2025-05-02,laura thomas,laura.thomas@example.com,Laptop Stand,Accessories,8,34,0.15,312.8,Latin America,Pending,Evan Wright
+ORD-10356,2026-05-16,EMILY CHEN,emily.chen@example.com,27-inch Monitor,Electronics,11,249.99,10%,2749.89,Asia-Pacific,Pending,Evan Wright
+ORD-10035,09/03/2025,DAVID WHITE,david.white@example.com,Mechanical Keyboard,Electronics,12,89.5,20,1074,Latin America,Pending,Bob Smith
+ORD-10335,2026-01-19,chris garcia,chris.garcia_at_example.com,Bluetooth Speaker,AUDIO,11,$75.00,,825,latin america,Completed,
+ORD-10377,,Mei Wilson,mei.wilson@example.com,Desk Mat,,12,USD 19.99,15,239.88,North America,Refunded,
+ORD-10185,2025-10-22,Carlos Chen,carlos.chen_at_example.com,USB-C Hub,,,45,,0,Latin America,Pending,
+ORD-10424,2026-06-25,CARLOS DOE,carlos.doe@example.com,Laptop Stand,Accessories,10,34,0.15,340,Latin America,Completed,"Wright, Evan"
+ORD-10326,2026-11-26,Mei Garcia,mei.garcia@example.com,desk mat,Office Supplies,11,19.99,,219.89,Latin America,Refunded,Fiona Gallagher
+ORD-10188,2025-10-03,Laura Anderson,laura.anderson@example.com,Noise Cancelling Headphones,Audio,0,199,15,0,Europe,refunded,"Gallagher, Fiona"
+ORD-10285,10/12/2025,Michael Garcia,michael.garcia@example.com,wireless mouse,Electronics,5,USD 29.99,,149.95,Latin America,Completed,
+ORD-10392,2026-02-09,Sarah Chen,sarah.chen@example.com,Mechanical Keyboard,electronics,12,89.5,0.1,1074,Europe,Refunded,"Smith, Bob"
+ORD-10166,14-Jun-2026,Emily White,,27-inch Monitor,ELECTRONICS,0,$249.99,5%,$0.0,Europe,Pending,
+ORD-10348,2025-09-13,SARAH WILSON,sarah.wilson@example.com,Noise Cancelling Headphones,Audio,14,$199.00,0.05,2786,North America,Completed,
+ORD-10299,01/03/2026,emily white,emily.white@example.com,Laptop Stand,Accessories,7,34,0.2,238,Asia-Pacific,Pending,"Gallagher, Fiona"
+ORD-10536,2026-10-06,,,Mech Keyboard,Electronics,12,89.5,0,$1074.0,Latin America,CANCELLED,
+ORD-10230,2026-04-22,Jane Chen,jane.chen@example.com,Desk Mat,Office Supplies,6,19.99,15%,119.94,Asia-Pacific,COMPLETED,Alice Johnson
+ORD-10042,2025-05-15,David Anderson,david.anderson@example.com,Ergonomic Chair,,15,$320.00,0.1,5520,Asia-Pacific,Refunded,
+ORD-10588,2025-07-29,Carlos Chen,carlos.chen@example.com,Desk Mat,Office Supplies,15,19.99,15%,299.85,North America,REFUNDED,"Gallagher, Fiona"
+ORD-10544,2026-01-15,Sarah Anderson,sarah.anderson_at_example.com,USB-C Hub,Accessories,2,-45,20,-103.5,APAC,Pending,Fiona Gallagher
+ORD-10447,2025-10-22,Laura Wilson,laura.wilson@example.com,Webcam HD,Electronics,,-59.99,5%,0,Asia-Pacific,,"Johnson, Alice"
+ORD-10448,2025/12/04,carlos doe,carlos.doe_at_example.com,Bluetooth Speaker,AUDIO,9999,TBD,5%,0,Latin America,Cancelled,"Johnson, Alice"
+ORD-10350,2026-08-06,Jane Harris,jane.harris@example.com,USB-C Hub,Accessories,-4,45,0.2,-180,Latin America,Pending,
+ORD-10046,12-Mar-2025,Daniel Wilson,daniel.wilson@example.com,USB-C Hub,Accessories,9999,45,5,449955,,Cancelled,
+ORD-10109,2025-02-03,daniel taylor,daniel.taylor@example.com,Desk Mat,OFFICE SUPPLIES,14,-19.99,5%,-321.84,Latin America,REFUNDED,Fiona Gallagher
+ORD-10618,2026-05-06,Emily Wilson,,Mechanical Keyboard,ELECTRONICS,9,89.5,0.1,926.32,,Cancled,Alice Johnson
+ORD-10030,2025-02-24,LAURA TAYLOR,laura.taylor@example.com,Webcam HD,Electronics,8,59.99,20%,551.91,Asia-Pacific,Completed,"Gallagher, Fiona"
+ORD-10420,2026-05-23,chris wilson,chris.wilson@example.com,Laptop Stand,Accessories,3,$34.00,1.5,102,Latin America,Refunded,Fiona Gallagher
+ORD-10105,2026-04-09,David Doe,david.doe@example.com,Mechanical Keyboard,Electronics,3,89.5,0.15,268.5,latin america,Refunded,Bob Smith
+ORD-10061,04/16/2025,Daniel Smith,daniel.smith@example.com,Ergonomic Chair,furniture,6,,0.15,0,asia-pacific,Completed,
+ORD-10084,2026-11-01,Sarah Doe,sarah.doe@example.com,Ergonomic Chair,Furniture,5,320,0.05,$1600.0,latin america,Cancelled,Evan Wright
+ORD-10491,2026-06-04,Chris Taylor,,Ergonomic Chair,Furniture,10,$320.00,0.1,3200,North America,Cancelled,Bob Smith
+ORD-10316,2026-08-27,david taylor,david.taylor@example.com,Mechanical Keyboard,ELECTRONICS,5,89.5,,514.62,Latin America,Pending,Evan Wright
+ORD-10451,2025-10-17,Emily Harris,emily.harris@example.com,Bluetooth Speaker,AUDIO,,75,15,0,Europe,Cancelled,Evan Wright
+ORD-10382,2025-10-03,Jessica Garcia,jessica.garcia@example.com,webcam hd,Electronics,2,59.99,0.15,137.98,Latin America,completed,Bob Smith
+ORD-10423,2025-11-24,John Jackson,john.jackson@example.com,Mechanical Keyboard,electronics,1,89.5,,89.5,North America,CANCELLED,"Prince, Diana"
+ORD-10497,2025-10-01,EMILY THOMAS,emily.thomas@example.com,bluetooth speaker,Audio,7,75,0,525,Europe,Refunded,Charlie Davis
+ORD-10648,2026-07-16,Michael Wilson,,laptop stand,Accessories,5,34,,170,EU,Pending,Alice Johnson
+ORD-10524,2025-10-05,SARAH ANDERSON,sarah.anderson@example.com,Mechanical Keyboard,Electronics,7,89.5,0.05,626.5,Europe,COMPLETED,Bob Smith
+ORD-10446,2026/09/26,,,Webcam HD,Electronics,8,59.99,15%,551.91,north america,Cancelled,Charlie Davis
+ORD-10001,2026-10-17,mei taylor,,ergonomic chair,Furniture,4,320,10%,1280,latin america,Cancelled,
+ORD-10627,2025-05-01,JESSICA BROWN,jessica.brown_at_example.com,Noise Cancelling Headphones,Audio,11,199,15%,2189,Europe,Completed,"Prince, Diana"
+ORD-10458,2026-03-31,jane wilson,jane.wilson@example.com,webcam hd,Electronics,1,59.99,15,59.99,Latin America,Cancelled,
+ORD-10489,06/10/2026,David Wilson,david.wilson_at_example.com,Mechanical Keyboard,Electronics,10,89.5,5%,895,Asia-Pacific,Cancelled,"Johnson, Alice"
+ORD-10089,2025-08-28,John Brown,john.brown@example.com,Bluetooth Speaker,Audio,3,-75,20%,-225,Asia-Pacific,Pending,
+ORD-10484,04/30/2026,Carlos White,carlos.white_at_example.com,Wireless Mouse,electronics,-1,29.99,,-34.49,North America,,Evan Wright
+ORD-10461,01/06/2026,,,Webcam HD,Electronics,15,59.99,10%,899.85,Asia-Pacific,,Alice Johnson
+ORD-10078,2025-11-18,chris chen,chris.chen@example.com,Desk Mat,OFFICE SUPPLIES,6,-19.99,0.15,-137.93,Asia-Pacific,Refunded,Charlie Davis
+ORD-10269,2025-10-26,jane white,jane.white@example.com,Bluetooth Speaker,Audio,5,75,15%,375,North America,Cancelled,"Johnson, Alice"
+ORD-10124,2025-05-17,Chris Smith,chris.smith_at_example.com,USB-C Hub,Accessories,12,45,0.05,540,North America,Pending,"Wright, Evan"
+ORD-10298,19-Feb-2025,David Anderson,david.anderson@example.com,Bluetooth Speaker,Audio,2,75,0.15,$150.0,Latin America,PENDING,Diana Prince
+ORD-10096,2026-01-24,Jessica Doe,,Webcam HD,Electronics,1,59.99,,59.99,Latin America,Completed,Charlie Davis
+ORD-10012,2026-04-14,,,Bluetooth Speaker,audio,15,75,0.05,1293.75,Asia-Pacific,Refunded,Fiona Gallagher
+ORD-10115,2026-05-05,Chris Smith,chris.smith@example.com,Laptop Stand,ACCESSORIES,9999,34,5%,339966,Europe,Pending,Bob Smith
+ORD-10429,2026-06-05,Jessica Taylor,jessica.taylor_at_example.com,Webcam HD,Electronics,9,59.99,5%,539.91,North America,completed,Alice Johnson
+ORD-10258,2026-04-22,emily anderson,,27-inch Monitor,Electronics,13,249.99,1.5,3249.87,Europe,,Charlie Davis
+ORD-10353,17-Jul-2026,Sarah Wilson,sarah.wilson@example.com,USB-C Hub,accessories,8,TBD,0.15,0,North America,Cancelled,Bob Smith
+ORD-10532,12/17/2025,David Smith,,Ergonomic Chair,FURNITURE,5,320,0.15,$1600.0,Latin America,Completed,"Wright, Evan"
+ORD-10170,19-Nov-2026,John White,john.white@example.com,Mechanical Keyboard,Electronics,11,89.5,0.2,984.5,North America,Cancelled,Charlie Davis
+ORD-10240,2026-10-20,jane doe,jane.doe@example.com,Ergonomic Chair,,7,320,,2240,Latin America,Cancelled,
+ORD-10161,,Michael White,michael.white@example.com,Noise Cancelling Headphones,Audio,15,$199.00,0.15,3432.75,North America,Completed,
+ORD-10074,2025-06-13,Daniel Jackson,,Webcam HD,Electronics,8,59.99,,479.92,Latin America,Completed,"Prince, Diana"
+ORD-10530,2026-08-28,Laura Taylor,laura.taylor@example.com,USB-C Hub,Accessories,1,$45.00,1.5,45,,Completed,"Smith, Bob"
+ORD-10063,2026-05-27,John Garcia,john.garcia@example.com,webcam hd,Electronics,3,59.99,0.1,179.97,North America,Completed,"Prince, Diana"
+ORD-10493,2025-05-12,Michael Thomas,michael.thomas@example.com,Webcam HD,Electronics,0,59.99,,$0.0,Europe,Cancelled,Evan Wright
+ORD-10048,2025-03-24,MICHAEL SMITH,michael.smith@example.com,Noise Cancelling Headphones,Audio,13,199,,2587,Europe,Pending,Diana Prince
+ORD-10592,30-Jul-2025,Chris Smith,chris.smith@example.com,ergonomic chair,FURNITURE,15,320,,4800,Europe,Cancelled,Charlie Davis
+ORD-10506,05-Sep-2025,Jessica White,jessica.white@example.com,USB-C Hub,Accessories,7,USD 45.00,1.5,315,LATAM,Refunded,Fiona Gallagher
+ORD-10021,11-Sep-2025,David White,david.white@example.com,Laptop Stand,ACCESSORIES,7,34,5,$238.0,Latin America,Refunded,Bob Smith
+ORD-10425,2025-01-11,Emily Chen,,Noise Cancelling Headphones,Audio,15,$199.00,0.1,2985,North America,Refunded,Bob Smith
+ORD-10193,2026-05-03,Daniel Taylor,daniel.taylor@example.com,Ergonomic Chair,Furniture,9,320,15%,2880,Latin America,Completed,
+ORD-10643,2026-01-13,Chris Thomas,chris.thomas@example.com,27-inch Monitor,Electronics,11,USD 249.99,20%,$2749.89,Latin America,REFUNDED,
+ORD-10216,2025-02-30,sarah smith,sarah.smith@example.com,Bluetooth Speaker,audio,1,75,,86.25,Asia-Pacific,Completed,Diana Prince
+ORD-10245,2026-10-18,,,USB-C Hub,Accessories,,45,0,0,EU,REFUNDED,Evan Wright
+ORD-10060,2026-04-05,Sarah Taylor,sarah.taylor@example.com,27-inch Monitor,Electronics,7,249.99,0.05,1749.93,Europe,Pending,Alice Johnson
+ORD-10222,2026-07-18,JESSICA BROWN,jessica.brown@example.com,Webcam HD,ELECTRONICS,11,59.99,0.2,659.89,Asia-Pacific,Cancled,Evan Wright
+ORD-10177,20-Aug-2026,Michael Harris,michael.harris@example.com,Noise Cancelling Headphones,Audio,1,199,,199,Latin America,completed,Evan Wright
+ORD-10450,2025/05/01,emily anderson,,27-inch monitor,ELECTRONICS,13,USD 249.99,5,3249.87,North America,Pending,"Johnson, Alice"
+ORD-10056,2025-12-27,,,Wireless Mouse,Electronics,10,29.99,0.2,299.9,North America,,Diana Prince
+ORD-10255,2025-08-10,JESSICA TAYLOR,jessica.taylor@example.com,27-inch Monitor,Electronics,10,USD 249.99,0,2874.88,North America,Completed,Diana Prince
+ORD-10386,2025-02-11,Carlos Chen,carlos.chen@example.com,bluetooth speaker,audio,,75,0,0,North America,,Fiona Gallagher
+ORD-10198,2025-09-17,David Wilson,david.wilson_at_example.com,27-inch Monitor,ELECTRONICS,10,249.99,5,2499.9,North America,Refunded,
+ORD-10069,2025/06/26,Jessica Smith,jessica.smith@example.com,Noise Cancelling Headphones,,12,,15%,0,EU,Pending,
+ORD-10169,2026-10-12,Carlos Chen,,Ergonomic Chair,Furniture,9,TBD,0.1,0,Europe,pending,
+ORD-10186,2026-09-26,Jane Smith,jane.smith@example.com,bluetooth speaker,Audio,0,$75.00,0.1,0,Latin America,Cancelled,
+ORD-10036,20-May-2025,David Thomas,david.thomas@example.com,Wireless Mouse,Electronics,3,29.99,0.1,103.47,Latin America,Cancelled,Fiona Gallagher
+ORD-10642,2025-05-12,CARLOS HARRIS,carlos.harris@example.com,Wireles Mouse,ELECTRONICS,4,29.99,0,137.95,Europe,Completed,

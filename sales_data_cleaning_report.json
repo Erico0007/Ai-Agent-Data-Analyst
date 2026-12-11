@@ -1,0 +1,3889 @@
+{
+  "source": {
+    "workbook": "C:\\Users\\Eric\\OneDrive - McGill University\\Desktop\\Python\\Ai Agent Data Analyst\\messy_sales_data_687_rows.xlsx",
+    "sheet": "Raw_Sales_Data"
+  },
+  "outputs": {
+    "clean_csv": "C:\\Users\\Eric\\OneDrive - McGill University\\Desktop\\Python\\Ai Agent Data Analyst\\messy_sales_data_687_rows_clean.csv",
+    "json_report": "C:\\Users\\Eric\\OneDrive - McGill University\\Desktop\\Python\\Ai Agent Data Analyst\\sales_data_cleaning_report.json",
+    "text_report": "C:\\Users\\Eric\\OneDrive - McGill University\\Desktop\\Python\\Ai Agent Data Analyst\\sales_data_cleaning_report.txt"
+  },
+  "summary": {
+    "input_rows": 690,
+    "clean_rows": 662,
+    "dropped_rows": 28,
+    "fixed_items": 253,
+    "dropped_by_reason": {
+      "fully_empty_row": 3,
+      "duplicate_after_standardization": 25
+    },
+    "fixes_by_type": {
+      "trim_whitespace_or_normalize_missing_marker": 253
+    }
+  },
+  "raw_profile": {
+    "row_count": 690,
+    "column_count": 13,
+    "exact_duplicate_rows": 27,
+    "fully_empty_rows": 3,
+    "columns": {
+      "GLOBAL RETAIL SALES EXPORT - CONFIDENTIAL": {
+        "dtype": "object",
+        "missing_values": 3,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 652,
+        "python_value_types": {
+          "str": 687
+        },
+        "case_variants": {
+          "variant_groups": 0,
+          "affected_rows": 0,
+          "examples": []
+        },
+        "examples": [
+          "Generated: 2026-12-11 | Source: Legacy ERP v2.4 (Unverified)",
+          "Order_ID",
+          "ORD-10101",
+          "ORD-10211",
+          "ORD-10463",
+          "ORD-10049",
+          "ORD-10625",
+          "ORD-10319"
+        ],
+        "numeric_parse_failures": {
+          "count": 687,
+          "examples": [
+            {
+              "source_excel_row": 2,
+              "value": "Generated: 2026-12-11 | Source: Legacy ERP v2.4 (Unverified)"
+            },
+            {
+              "source_excel_row": 4,
+              "value": "Order_ID"
+            },
+            {
+              "source_excel_row": 5,
+              "value": "ORD-10101"
+            },
+            {
+              "source_excel_row": 6,
+              "value": "ORD-10211"
+            },
+            {
+              "source_excel_row": 7,
+              "value": "ORD-10463"
+            },
+            {
+              "source_excel_row": 8,
+              "value": "ORD-10049"
+            },
+            {
+              "source_excel_row": 9,
+              "value": "ORD-10625"
+            },
+            {
+              "source_excel_row": 10,
+              "value": "ORD-10319"
+            },
+            {
+              "source_excel_row": 11,
+              "value": "ORD-10004"
+            },
+            {
+              "source_excel_row": 12,
+              "value": "ORD-10031"
+            }
+          ]
+        }
+      },
+      "Unnamed: 1": {
+        "dtype": "object",
+        "missing_values": 26,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 41,
+        "distinct_values": 489,
+        "python_value_types": {
+          "str": 664
+        },
+        "case_variants": {
+          "variant_groups": 0,
+          "affected_rows": 0,
+          "examples": []
+        },
+        "examples": [
+          "Order Date",
+          "2026-02-10",
+          "02/02/2026",
+          "2025-10-28",
+          "11/17/2025",
+          "2025-11-14",
+          "2025-09-21",
+          "04-Aug-2026"
+        ]
+      },
+      "Unnamed: 2": {
+        "dtype": "object",
+        "missing_values": 56,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 67,
+        "distinct_values": 333,
+        "python_value_types": {
+          "str": 634
+        },
+        "case_variants": {
+          "variant_groups": 104,
+          "affected_rows": 481,
+          "examples": [
+            {
+              "spellings": {
+                "Laura Thomas": 5,
+                "laura thomas": 1
+              },
+              "rows": 6
+            },
+            {
+              "spellings": {
+                "Emily Harris": 5,
+                "emily harris": 1
+              },
+              "rows": 6
+            },
+            {
+              "spellings": {
+                "Emily Brown": 4,
+                "emily brown": 1,
+                "EMILY BROWN": 1
+              },
+              "rows": 6
+            },
+            {
+              "spellings": {
+                "JOHN HARRIS": 1,
+                "John Harris": 3
+              },
+              "rows": 4
+            },
+            {
+              "spellings": {
+                "jane white": 3,
+                "Jane White": 1
+              },
+              "rows": 4
+            },
+            {
+              "spellings": {
+                "michael wilson": 2,
+                "Michael Wilson": 2,
+                "MICHAEL WILSON": 1
+              },
+              "rows": 5
+            },
+            {
+              "spellings": {
+                "Jessica Smith": 6,
+                "JESSICA SMITH": 1
+              },
+              "rows": 7
+            },
+            {
+              "spellings": {
+                "EMILY JACKSON": 1,
+                "Emily Jackson": 6
+              },
+              "rows": 7
+            },
+            {
+              "spellings": {
+                "Mei Brown": 7,
+                "mei brown": 1
+              },
+              "rows": 8
+            },
+            {
+              "spellings": {
+                "Michael Taylor": 3,
+                "michael taylor": 2
+              },
+              "rows": 5
+            }
+          ]
+        },
+        "examples": [
+          "Customer Name ",
+          "Laura Thomas",
+          "  Carlos Garcia   ",
+          "Emily Harris",
+          "Emily Brown",
+          "JOHN HARRIS",
+          "jane white",
+          "Emily Wilson"
+        ]
+      },
+      "Unnamed: 3": {
+        "dtype": "object",
+        "missing_values": 132,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 181,
+        "python_value_types": {
+          "str": 558
+        },
+        "case_variants": {
+          "variant_groups": 0,
+          "affected_rows": 0,
+          "examples": []
+        },
+        "examples": [
+          "customer_email",
+          "laura.thomas@example.com",
+          "carlos.garcia@example.com",
+          "emily.harris@example.com",
+          "john.harris_at_example.com",
+          "jane.white@example.com",
+          "emily.wilson@example.com",
+          "michael.wilson_at_example.com"
+        ]
+      },
+      "Unnamed: 4": {
+        "dtype": "object",
+        "missing_values": 4,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 105,
+        "distinct_values": 35,
+        "python_value_types": {
+          "str": 686
+        },
+        "case_variants": {
+          "variant_groups": 10,
+          "affected_rows": 546,
+          "examples": [
+            {
+              "spellings": {
+                "Bluetooth Speaker": 43,
+                "bluetooth speaker": 10
+              },
+              "rows": 53
+            },
+            {
+              "spellings": {
+                "Webcam HD": 55,
+                "webcam hd": 6
+              },
+              "rows": 61
+            },
+            {
+              "spellings": {
+                "Mechanical Keyboard": 48,
+                "mechanical keyboard": 8
+              },
+              "rows": 56
+            },
+            {
+              "spellings": {
+                "Wireless Mouse": 42,
+                "wireless mouse": 10
+              },
+              "rows": 52
+            },
+            {
+              "spellings": {
+                "Desk Mat": 42,
+                "desk mat": 9
+              },
+              "rows": 51
+            },
+            {
+              "spellings": {
+                "USB-C Hub": 48,
+                "usb-c hub": 8
+              },
+              "rows": 56
+            },
+            {
+              "spellings": {
+                "Noise Cancelling Headphones": 55,
+                "noise cancelling headphones": 8
+              },
+              "rows": 63
+            },
+            {
+              "spellings": {
+                "27-inch Monitor": 43,
+                "27-inch monitor": 5
+              },
+              "rows": 48
+            },
+            {
+              "spellings": {
+                "Laptop Stand": 51,
+                "laptop stand": 4
+              },
+              "rows": 55
+            },
+            {
+              "spellings": {
+                "Ergonomic Chair": 47,
+                "ergonomic chair": 4
+              },
+              "rows": 51
+            }
+          ]
+        },
+        "examples": [
+          "Product",
+          "Bluetooth Speaker",
+          "Webcam HD",
+          "Mechanical Keyboard",
+          "mechanical keyboard",
+          "Wireles Mouse",
+          " Desk Mat ",
+          "Wireless Mouse"
+        ]
+      },
+      "Unnamed: 5": {
+        "dtype": "object",
+        "missing_values": 38,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 17,
+        "python_value_types": {
+          "str": 652
+        },
+        "case_variants": {
+          "variant_groups": 5,
+          "affected_rows": 639,
+          "examples": [
+            {
+              "spellings": {
+                "audio": 14,
+                "Audio": 101,
+                "AUDIO": 18
+              },
+              "rows": 133
+            },
+            {
+              "spellings": {
+                "ELECTRONICS": 53,
+                "Electronics": 181,
+                "electronics": 30
+              },
+              "rows": 264
+            },
+            {
+              "spellings": {
+                "Office Supplies": 42,
+                "OFFICE SUPPLIES": 14,
+                "office supplies": 2
+              },
+              "rows": 58
+            },
+            {
+              "spellings": {
+                "Accessories": 99,
+                "accessories": 11,
+                "ACCESSORIES": 15
+              },
+              "rows": 125
+            },
+            {
+              "spellings": {
+                "Furniture": 48,
+                "FURNITURE": 5,
+                "furniture": 6
+              },
+              "rows": 59
+            }
+          ]
+        },
+        "examples": [
+          "Category",
+          "audio",
+          "ELECTRONICS",
+          "Electronics",
+          "Office Supplies",
+          "Elec.",
+          "Accessories",
+          "Audio"
+        ]
+      },
+      "Unnamed: 6": {
+        "dtype": "object",
+        "missing_values": 27,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 33,
+        "python_value_types": {
+          "str": 25,
+          "int": 638
+        },
+        "case_variants": {
+          "variant_groups": 0,
+          "affected_rows": 0,
+          "examples": []
+        },
+        "examples": [
+          "Qty",
+          7,
+          14,
+          13,
+          9999,
+          0,
+          12,
+          5
+        ]
+      },
+      "Unnamed: 7": {
+        "dtype": "object",
+        "missing_values": 35,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 42,
+        "python_value_types": {
+          "str": 119,
+          "float": 278,
+          "int": 258
+        },
+        "case_variants": {
+          "variant_groups": 0,
+          "affected_rows": 0,
+          "examples": []
+        },
+        "examples": [
+          "Unit Price ($)",
+          "TBD",
+          59.99,
+          89.5,
+          29.99,
+          19.99,
+          "$320.00",
+          "$249.99"
+        ]
+      },
+      "Unnamed: 8": {
+        "dtype": "object",
+        "missing_values": 106,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 15,
+        "python_value_types": {
+          "str": 143,
+          "float": 290,
+          "int": 151
+        },
+        "case_variants": {
+          "variant_groups": 0,
+          "affected_rows": 0,
+          "examples": []
+        },
+        "examples": [
+          "Discount",
+          0.15,
+          0.05,
+          10,
+          0.2,
+          "5%",
+          15,
+          0
+        ]
+      },
+      "Unnamed: 9": {
+        "dtype": "object",
+        "missing_values": 7,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 313,
+        "python_value_types": {
+          "str": 48,
+          "int": 308,
+          "float": 327
+        },
+        "case_variants": {
+          "variant_groups": 0,
+          "affected_rows": 0,
+          "examples": []
+        },
+        "examples": [
+          "Total_Revenue",
+          0,
+          965.84,
+          1253,
+          1338.02,
+          344850.51,
+          239.88,
+          149.95
+        ]
+      },
+      "Unnamed: 10": {
+        "dtype": "object",
+        "missing_values": 63,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 40,
+        "distinct_values": 16,
+        "python_value_types": {
+          "str": 627
+        },
+        "case_variants": {
+          "variant_groups": 4,
+          "affected_rows": 510,
+          "examples": [
+            {
+              "spellings": {
+                "Latin America": 116,
+                "latin america": 13
+              },
+              "rows": 129
+            },
+            {
+              "spellings": {
+                "Europe": 94,
+                "europe": 21
+              },
+              "rows": 115
+            },
+            {
+              "spellings": {
+                "Asia-Pacific": 113,
+                "asia-pacific": 14
+              },
+              "rows": 127
+            },
+            {
+              "spellings": {
+                "North America": 115,
+                "north america": 24
+              },
+              "rows": 139
+            }
+          ]
+        },
+        "examples": [
+          "Region",
+          "Latin America",
+          "Europe",
+          "Asia-Pacific",
+          "APAC",
+          "LATAM",
+          "europe",
+          "  Latin America"
+        ]
+      },
+      "Unnamed: 11": {
+        "dtype": "object",
+        "missing_values": 43,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 16,
+        "python_value_types": {
+          "str": 647
+        },
+        "case_variants": {
+          "variant_groups": 4,
+          "affected_rows": 621,
+          "examples": [
+            {
+              "spellings": {
+                "Cancelled": 116,
+                "cancelled": 20,
+                "CANCELLED": 13
+              },
+              "rows": 149
+            },
+            {
+              "spellings": {
+                "COMPLETED": 29,
+                "completed": 22,
+                "Completed": 96
+              },
+              "rows": 147
+            },
+            {
+              "spellings": {
+                "Refunded": 117,
+                "REFUNDED": 33,
+                "refunded": 15
+              },
+              "rows": 165
+            },
+            {
+              "spellings": {
+                "Pending": 114,
+                "pending": 21,
+                "PENDING": 25
+              },
+              "rows": 160
+            }
+          ]
+        },
+        "examples": [
+          "Order Status",
+          "Cancelled",
+          "COMPLETED",
+          "completed",
+          "Refunded",
+          "Pending",
+          "pending",
+          "Complted"
+        ]
+      },
+      "Unnamed: 12": {
+        "dtype": "object",
+        "missing_values": 161,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 13,
+        "python_value_types": {
+          "str": 529
+        },
+        "case_variants": {
+          "variant_groups": 0,
+          "affected_rows": 0,
+          "examples": []
+        },
+        "examples": [
+          "Sales_Rep",
+          "Diana Prince",
+          "Evan Wright",
+          "Alice Johnson",
+          "Fiona Gallagher",
+          "Davis, Charlie",
+          "Charlie Davis",
+          "Smith, Bob"
+        ]
+      }
+    }
+  },
+  "changes": [
+    {
+      "source_excel_row": 23,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/09/21  ",
+      "new_value": "2026/09/21",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 34,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/07/04  ",
+      "new_value": "2026/07/04",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 37,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/07/17  ",
+      "new_value": "2026/07/17",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 46,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/05/09  ",
+      "new_value": "2026/05/09",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 61,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/09/10  ",
+      "new_value": "2026/09/10",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 139,
+      "column": "Unnamed: 1",
+      "old_value": "  2025/12/30  ",
+      "new_value": "2025/12/30",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 163,
+      "column": "Unnamed: 1",
+      "old_value": "  2025/06/28  ",
+      "new_value": "2025/06/28",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 182,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/03/17  ",
+      "new_value": "2026/03/17",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 195,
+      "column": "Unnamed: 1",
+      "old_value": "  2025/06/10  ",
+      "new_value": "2025/06/10",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 205,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/10/07  ",
+      "new_value": "2026/10/07",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 222,
+      "column": "Unnamed: 1",
+      "old_value": "  2025/02/13  ",
+      "new_value": "2025/02/13",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 223,
+      "column": "Unnamed: 1",
+      "old_value": "  2025/03/19  ",
+      "new_value": "2025/03/19",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 226,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/01/07  ",
+      "new_value": "2026/01/07",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 236,
+      "column": "Unnamed: 1",
+      "old_value": "  2025/02/23  ",
+      "new_value": "2025/02/23",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 242,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/10/13  ",
+      "new_value": "2026/10/13",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 256,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/07/01  ",
+      "new_value": "2026/07/01",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 261,
+      "column": "Unnamed: 1",
+      "old_value": "  2025/10/14  ",
+      "new_value": "2025/10/14",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 263,
+      "column": "Unnamed: 1",
+      "old_value": "  2025/09/18  ",
+      "new_value": "2025/09/18",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 269,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/02/27  ",
+      "new_value": "2026/02/27",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 287,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/04/11  ",
+      "new_value": "2026/04/11",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 291,
+      "column": "Unnamed: 1",
+      "old_value": "  2025/10/08  ",
+      "new_value": "2025/10/08",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 298,
+      "column": "Unnamed: 1",
+      "old_value": "  2025/02/14  ",
+      "new_value": "2025/02/14",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 345,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/11/14  ",
+      "new_value": "2026/11/14",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 347,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/10/24  ",
+      "new_value": "2026/10/24",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 358,
+      "column": "Unnamed: 1",
+      "old_value": "  2025/08/15  ",
+      "new_value": "2025/08/15",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 391,
+      "column": "Unnamed: 1",
+      "old_value": "  2025/07/25  ",
+      "new_value": "2025/07/25",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 392,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/08/21  ",
+      "new_value": "2026/08/21",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 423,
+      "column": "Unnamed: 1",
+      "old_value": "  2025/02/14  ",
+      "new_value": "2025/02/14",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 428,
+      "column": "Unnamed: 1",
+      "old_value": "  2025/08/03  ",
+      "new_value": "2025/08/03",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 478,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/07/05  ",
+      "new_value": "2026/07/05",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 500,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/05/28  ",
+      "new_value": "2026/05/28",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 511,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/09/28  ",
+      "new_value": "2026/09/28",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 525,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/06/27  ",
+      "new_value": "2026/06/27",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 542,
+      "column": "Unnamed: 1",
+      "old_value": "  2025/06/03  ",
+      "new_value": "2025/06/03",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 554,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/05/03  ",
+      "new_value": "2026/05/03",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 586,
+      "column": "Unnamed: 1",
+      "old_value": "  2025/07/09  ",
+      "new_value": "2025/07/09",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 622,
+      "column": "Unnamed: 1",
+      "old_value": "  2025/12/04  ",
+      "new_value": "2025/12/04",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 641,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/09/26  ",
+      "new_value": "2026/09/26",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 663,
+      "column": "Unnamed: 1",
+      "old_value": "  2026/03/17  ",
+      "new_value": "2026/03/17",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 684,
+      "column": "Unnamed: 1",
+      "old_value": "  2025/05/01  ",
+      "new_value": "2025/05/01",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 689,
+      "column": "Unnamed: 1",
+      "old_value": "  2025/06/26  ",
+      "new_value": "2025/06/26",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 6,
+      "column": "Unnamed: 2",
+      "old_value": "Customer Name ",
+      "new_value": "Customer Name",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 8,
+      "column": "Unnamed: 2",
+      "old_value": "  Carlos Garcia   ",
+      "new_value": "Carlos Garcia",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 22,
+      "column": "Unnamed: 2",
+      "old_value": "  Laura Brown   ",
+      "new_value": "Laura Brown",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 37,
+      "column": "Unnamed: 2",
+      "old_value": "  Mei White   ",
+      "new_value": "Mei White",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 40,
+      "column": "Unnamed: 2",
+      "old_value": "  John Thomas   ",
+      "new_value": "John Thomas",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 55,
+      "column": "Unnamed: 2",
+      "old_value": "  Michael White   ",
+      "new_value": "Michael White",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 56,
+      "column": "Unnamed: 2",
+      "old_value": "  Sarah Doe   ",
+      "new_value": "Sarah Doe",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 57,
+      "column": "Unnamed: 2",
+      "old_value": "  Carlos Smith   ",
+      "new_value": "Carlos Smith",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 67,
+      "column": "Unnamed: 2",
+      "old_value": "  Daniel Anderson   ",
+      "new_value": "Daniel Anderson",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 68,
+      "column": "Unnamed: 2",
+      "old_value": "  Daniel Chen   ",
+      "new_value": "Daniel Chen",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 77,
+      "column": "Unnamed: 2",
+      "old_value": "  Daniel Chen   ",
+      "new_value": "Daniel Chen",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 80,
+      "column": "Unnamed: 2",
+      "old_value": "  John Brown   ",
+      "new_value": "John Brown",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 88,
+      "column": "Unnamed: 2",
+      "old_value": "  David Wilson   ",
+      "new_value": "David Wilson",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 93,
+      "column": "Unnamed: 2",
+      "old_value": "  David Harris   ",
+      "new_value": "David Harris",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 101,
+      "column": "Unnamed: 2",
+      "old_value": "  Laura Jackson   ",
+      "new_value": "Laura Jackson",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 120,
+      "column": "Unnamed: 2",
+      "old_value": "  Sarah Brown   ",
+      "new_value": "Sarah Brown",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 167,
+      "column": "Unnamed: 2",
+      "old_value": "  Chris Brown   ",
+      "new_value": "Chris Brown",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 184,
+      "column": "Unnamed: 2",
+      "old_value": "  Sarah Jackson   ",
+      "new_value": "Sarah Jackson",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 204,
+      "column": "Unnamed: 2",
+      "old_value": "  Emily Brown   ",
+      "new_value": "Emily Brown",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 233,
+      "column": "Unnamed: 2",
+      "old_value": "  Jessica Doe   ",
+      "new_value": "Jessica Doe",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 234,
+      "column": "Unnamed: 2",
+      "old_value": "  David Doe   ",
+      "new_value": "David Doe",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 237,
+      "column": "Unnamed: 2",
+      "old_value": "  Laura Brown   ",
+      "new_value": "Laura Brown",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 256,
+      "column": "Unnamed: 2",
+      "old_value": "  Sarah Doe   ",
+      "new_value": "Sarah Doe",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 270,
+      "column": "Unnamed: 2",
+      "old_value": "  John Doe   ",
+      "new_value": "John Doe",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 275,
+      "column": "Unnamed: 2",
+      "old_value": "  Jane Garcia   ",
+      "new_value": "Jane Garcia",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 279,
+      "column": "Unnamed: 2",
+      "old_value": "  Chris Doe   ",
+      "new_value": "Chris Doe",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 287,
+      "column": "Unnamed: 2",
+      "old_value": "  John Garcia   ",
+      "new_value": "John Garcia",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 300,
+      "column": "Unnamed: 2",
+      "old_value": "  Carlos Anderson   ",
+      "new_value": "Carlos Anderson",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 314,
+      "column": "Unnamed: 2",
+      "old_value": "  Carlos Wilson   ",
+      "new_value": "Carlos Wilson",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 325,
+      "column": "Unnamed: 2",
+      "old_value": "  John Smith   ",
+      "new_value": "John Smith",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 342,
+      "column": "Unnamed: 2",
+      "old_value": "  John Wilson   ",
+      "new_value": "John Wilson",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 358,
+      "column": "Unnamed: 2",
+      "old_value": "  Carlos Anderson   ",
+      "new_value": "Carlos Anderson",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 371,
+      "column": "Unnamed: 2",
+      "old_value": "  Laura Anderson   ",
+      "new_value": "Laura Anderson",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 375,
+      "column": "Unnamed: 2",
+      "old_value": "  Sarah Chen   ",
+      "new_value": "Sarah Chen",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 380,
+      "column": "Unnamed: 2",
+      "old_value": "  Michael Wilson   ",
+      "new_value": "Michael Wilson",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 386,
+      "column": "Unnamed: 2",
+      "old_value": "  Jane Jackson   ",
+      "new_value": "Jane Jackson",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 414,
+      "column": "Unnamed: 2",
+      "old_value": "  Jane Anderson   ",
+      "new_value": "Jane Anderson",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 425,
+      "column": "Unnamed: 2",
+      "old_value": "  Laura Harris   ",
+      "new_value": "Laura Harris",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 428,
+      "column": "Unnamed: 2",
+      "old_value": "  Chris Chen   ",
+      "new_value": "Chris Chen",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 441,
+      "column": "Unnamed: 2",
+      "old_value": "  Daniel Wilson   ",
+      "new_value": "Daniel Wilson",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 459,
+      "column": "Unnamed: 2",
+      "old_value": "  Carlos Jackson   ",
+      "new_value": "Carlos Jackson",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 467,
+      "column": "Unnamed: 2",
+      "old_value": "  Chris Harris   ",
+      "new_value": "Chris Harris",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 468,
+      "column": "Unnamed: 2",
+      "old_value": "  Michael Anderson   ",
+      "new_value": "Michael Anderson",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 481,
+      "column": "Unnamed: 2",
+      "old_value": "  Jane Thomas   ",
+      "new_value": "Jane Thomas",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 488,
+      "column": "Unnamed: 2",
+      "old_value": "  Laura Taylor   ",
+      "new_value": "Laura Taylor",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 497,
+      "column": "Unnamed: 2",
+      "old_value": "  Jessica Doe   ",
+      "new_value": "Jessica Doe",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 501,
+      "column": "Unnamed: 2",
+      "old_value": "  Carlos Brown   ",
+      "new_value": "Carlos Brown",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 532,
+      "column": "Unnamed: 2",
+      "old_value": "  Jane Smith   ",
+      "new_value": "Jane Smith",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 537,
+      "column": "Unnamed: 2",
+      "old_value": "  David White   ",
+      "new_value": "David White",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 538,
+      "column": "Unnamed: 2",
+      "old_value": "  Laura Garcia   ",
+      "new_value": "Laura Garcia",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 544,
+      "column": "Unnamed: 2",
+      "old_value": "  Daniel Doe   ",
+      "new_value": "Daniel Doe",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 546,
+      "column": "Unnamed: 2",
+      "old_value": "  Sarah Thomas   ",
+      "new_value": "Sarah Thomas",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 553,
+      "column": "Unnamed: 2",
+      "old_value": "  John Garcia   ",
+      "new_value": "John Garcia",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 560,
+      "column": "Unnamed: 2",
+      "old_value": "  John Anderson   ",
+      "new_value": "John Anderson",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 564,
+      "column": "Unnamed: 2",
+      "old_value": "  Mei Chen   ",
+      "new_value": "Mei Chen",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 568,
+      "column": "Unnamed: 2",
+      "old_value": "  Mei Chen   ",
+      "new_value": "Mei Chen",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 571,
+      "column": "Unnamed: 2",
+      "old_value": "  Daniel White   ",
+      "new_value": "Daniel White",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 595,
+      "column": "Unnamed: 2",
+      "old_value": "  David Chen   ",
+      "new_value": "David Chen",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 609,
+      "column": "Unnamed: 2",
+      "old_value": "  Laura Anderson   ",
+      "new_value": "Laura Anderson",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 623,
+      "column": "Unnamed: 2",
+      "old_value": "  Jane Harris   ",
+      "new_value": "Jane Harris",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 626,
+      "column": "Unnamed: 2",
+      "old_value": "  Emily Wilson   ",
+      "new_value": "Emily Wilson",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 631,
+      "column": "Unnamed: 2",
+      "old_value": "  Daniel Smith   ",
+      "new_value": "Daniel Smith",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 657,
+      "column": "Unnamed: 2",
+      "old_value": "  Jessica Taylor   ",
+      "new_value": "Jessica Taylor",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 675,
+      "column": "Unnamed: 2",
+      "old_value": "  Jessica Taylor   ",
+      "new_value": "Jessica Taylor",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 687,
+      "column": "Unnamed: 2",
+      "old_value": "  Carlos Chen   ",
+      "new_value": "Carlos Chen",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 688,
+      "column": "Unnamed: 2",
+      "old_value": "  David Wilson   ",
+      "new_value": "David Wilson",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 692,
+      "column": "Unnamed: 2",
+      "old_value": "  David Thomas   ",
+      "new_value": "David Thomas",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 13,
+      "column": "Unnamed: 4",
+      "old_value": " Desk Mat ",
+      "new_value": "Desk Mat",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 16,
+      "column": "Unnamed: 4",
+      "old_value": " 27-inch Monitor ",
+      "new_value": "27-inch Monitor",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 37,
+      "column": "Unnamed: 4",
+      "old_value": " Webcam HD ",
+      "new_value": "Webcam HD",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 41,
+      "column": "Unnamed: 4",
+      "old_value": " Desk Mat ",
+      "new_value": "Desk Mat",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 51,
+      "column": "Unnamed: 4",
+      "old_value": " Ergonomic Chair ",
+      "new_value": "Ergonomic Chair",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 56,
+      "column": "Unnamed: 4",
+      "old_value": " Ergonomic Chair ",
+      "new_value": "Ergonomic Chair",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 62,
+      "column": "Unnamed: 4",
+      "old_value": " Mechanical Keyboard ",
+      "new_value": "Mechanical Keyboard",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 72,
+      "column": "Unnamed: 4",
+      "old_value": " Desk Mat ",
+      "new_value": "Desk Mat",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 79,
+      "column": "Unnamed: 4",
+      "old_value": " Mechanical Keyboard ",
+      "new_value": "Mechanical Keyboard",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 93,
+      "column": "Unnamed: 4",
+      "old_value": " Wireless Mouse ",
+      "new_value": "Wireless Mouse",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 95,
+      "column": "Unnamed: 4",
+      "old_value": " Noise Cancelling Headphones ",
+      "new_value": "Noise Cancelling Headphones",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 100,
+      "column": "Unnamed: 4",
+      "old_value": " Webcam HD ",
+      "new_value": "Webcam HD",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 103,
+      "column": "Unnamed: 4",
+      "old_value": " Mechanical Keyboard ",
+      "new_value": "Mechanical Keyboard",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 106,
+      "column": "Unnamed: 4",
+      "old_value": " Noise Cancelling Headphones ",
+      "new_value": "Noise Cancelling Headphones",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 107,
+      "column": "Unnamed: 4",
+      "old_value": " USB-C Hub ",
+      "new_value": "USB-C Hub",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 114,
+      "column": "Unnamed: 4",
+      "old_value": " Ergonomic Chair ",
+      "new_value": "Ergonomic Chair",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 121,
+      "column": "Unnamed: 4",
+      "old_value": " Noise Cancelling Headphones ",
+      "new_value": "Noise Cancelling Headphones",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 129,
+      "column": "Unnamed: 4",
+      "old_value": " Wireless Mouse ",
+      "new_value": "Wireless Mouse",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 137,
+      "column": "Unnamed: 4",
+      "old_value": " Mechanical Keyboard ",
+      "new_value": "Mechanical Keyboard",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 138,
+      "column": "Unnamed: 4",
+      "old_value": " USB-C Hub ",
+      "new_value": "USB-C Hub",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 143,
+      "column": "Unnamed: 4",
+      "old_value": " Webcam HD ",
+      "new_value": "Webcam HD",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 148,
+      "column": "Unnamed: 4",
+      "old_value": " USB-C Hub ",
+      "new_value": "USB-C Hub",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 155,
+      "column": "Unnamed: 4",
+      "old_value": " Ergonomic Chair ",
+      "new_value": "Ergonomic Chair",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 157,
+      "column": "Unnamed: 4",
+      "old_value": " Wireless Mouse ",
+      "new_value": "Wireless Mouse",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 158,
+      "column": "Unnamed: 4",
+      "old_value": " Desk Mat ",
+      "new_value": "Desk Mat",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 159,
+      "column": "Unnamed: 4",
+      "old_value": " Ergonomic Chair ",
+      "new_value": "Ergonomic Chair",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 163,
+      "column": "Unnamed: 4",
+      "old_value": " Mechanical Keyboard ",
+      "new_value": "Mechanical Keyboard",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 176,
+      "column": "Unnamed: 4",
+      "old_value": " Wireless Mouse ",
+      "new_value": "Wireless Mouse",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 182,
+      "column": "Unnamed: 4",
+      "old_value": " Webcam HD ",
+      "new_value": "Webcam HD",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 186,
+      "column": "Unnamed: 4",
+      "old_value": " Bluetooth Speaker ",
+      "new_value": "Bluetooth Speaker",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 197,
+      "column": "Unnamed: 4",
+      "old_value": " Bluetooth Speaker ",
+      "new_value": "Bluetooth Speaker",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 202,
+      "column": "Unnamed: 4",
+      "old_value": " Noise Cancelling Headphones ",
+      "new_value": "Noise Cancelling Headphones",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 204,
+      "column": "Unnamed: 4",
+      "old_value": " Mechanical Keyboard ",
+      "new_value": "Mechanical Keyboard",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 216,
+      "column": "Unnamed: 4",
+      "old_value": " 27-inch Monitor ",
+      "new_value": "27-inch Monitor",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 218,
+      "column": "Unnamed: 4",
+      "old_value": " Webcam HD ",
+      "new_value": "Webcam HD",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 223,
+      "column": "Unnamed: 4",
+      "old_value": " Bluetooth Speaker ",
+      "new_value": "Bluetooth Speaker",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 227,
+      "column": "Unnamed: 4",
+      "old_value": " Mechanical Keyboard ",
+      "new_value": "Mechanical Keyboard",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 229,
+      "column": "Unnamed: 4",
+      "old_value": " Ergonomic Chair ",
+      "new_value": "Ergonomic Chair",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 238,
+      "column": "Unnamed: 4",
+      "old_value": " Bluetooth Speaker ",
+      "new_value": "Bluetooth Speaker",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 241,
+      "column": "Unnamed: 4",
+      "old_value": " Wireless Mouse ",
+      "new_value": "Wireless Mouse",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 247,
+      "column": "Unnamed: 4",
+      "old_value": " Mechanical Keyboard ",
+      "new_value": "Mechanical Keyboard",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 275,
+      "column": "Unnamed: 4",
+      "old_value": " USB-C Hub ",
+      "new_value": "USB-C Hub",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 283,
+      "column": "Unnamed: 4",
+      "old_value": " USB-C Hub ",
+      "new_value": "USB-C Hub",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 286,
+      "column": "Unnamed: 4",
+      "old_value": " Desk Mat ",
+      "new_value": "Desk Mat",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 291,
+      "column": "Unnamed: 4",
+      "old_value": " Bluetooth Speaker ",
+      "new_value": "Bluetooth Speaker",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 293,
+      "column": "Unnamed: 4",
+      "old_value": " USB-C Hub ",
+      "new_value": "USB-C Hub",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 302,
+      "column": "Unnamed: 4",
+      "old_value": " Noise Cancelling Headphones ",
+      "new_value": "Noise Cancelling Headphones",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 308,
+      "column": "Unnamed: 4",
+      "old_value": " Webcam HD ",
+      "new_value": "Webcam HD",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 311,
+      "column": "Unnamed: 4",
+      "old_value": " Noise Cancelling Headphones ",
+      "new_value": "Noise Cancelling Headphones",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 313,
+      "column": "Unnamed: 4",
+      "old_value": " Wireless Mouse ",
+      "new_value": "Wireless Mouse",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 329,
+      "column": "Unnamed: 4",
+      "old_value": " Laptop Stand ",
+      "new_value": "Laptop Stand",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 336,
+      "column": "Unnamed: 4",
+      "old_value": " Mechanical Keyboard ",
+      "new_value": "Mechanical Keyboard",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 338,
+      "column": "Unnamed: 4",
+      "old_value": " 27-inch Monitor ",
+      "new_value": "27-inch Monitor",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 354,
+      "column": "Unnamed: 4",
+      "old_value": " Noise Cancelling Headphones ",
+      "new_value": "Noise Cancelling Headphones",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 362,
+      "column": "Unnamed: 4",
+      "old_value": " Mechanical Keyboard ",
+      "new_value": "Mechanical Keyboard",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 385,
+      "column": "Unnamed: 4",
+      "old_value": " Bluetooth Speaker ",
+      "new_value": "Bluetooth Speaker",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 394,
+      "column": "Unnamed: 4",
+      "old_value": " Desk Mat ",
+      "new_value": "Desk Mat",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 399,
+      "column": "Unnamed: 4",
+      "old_value": " Mechanical Keyboard ",
+      "new_value": "Mechanical Keyboard",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 406,
+      "column": "Unnamed: 4",
+      "old_value": " Desk Mat ",
+      "new_value": "Desk Mat",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 409,
+      "column": "Unnamed: 4",
+      "old_value": " Ergonomic Chair ",
+      "new_value": "Ergonomic Chair",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 411,
+      "column": "Unnamed: 4",
+      "old_value": " Noise Cancelling Headphones ",
+      "new_value": "Noise Cancelling Headphones",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 415,
+      "column": "Unnamed: 4",
+      "old_value": " Bluetooth Speaker ",
+      "new_value": "Bluetooth Speaker",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 424,
+      "column": "Unnamed: 4",
+      "old_value": " Webcam HD ",
+      "new_value": "Webcam HD",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 426,
+      "column": "Unnamed: 4",
+      "old_value": " Webcam HD ",
+      "new_value": "Webcam HD",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 429,
+      "column": "Unnamed: 4",
+      "old_value": " USB-C Hub ",
+      "new_value": "USB-C Hub",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 441,
+      "column": "Unnamed: 4",
+      "old_value": " Mechanical Keyboard ",
+      "new_value": "Mechanical Keyboard",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 466,
+      "column": "Unnamed: 4",
+      "old_value": " 27-inch Monitor ",
+      "new_value": "27-inch Monitor",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 474,
+      "column": "Unnamed: 4",
+      "old_value": " Laptop Stand ",
+      "new_value": "Laptop Stand",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 481,
+      "column": "Unnamed: 4",
+      "old_value": " Noise Cancelling Headphones ",
+      "new_value": "Noise Cancelling Headphones",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 495,
+      "column": "Unnamed: 4",
+      "old_value": " Mechanical Keyboard ",
+      "new_value": "Mechanical Keyboard",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 496,
+      "column": "Unnamed: 4",
+      "old_value": " Wireless Mouse ",
+      "new_value": "Wireless Mouse",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 500,
+      "column": "Unnamed: 4",
+      "old_value": " Laptop Stand ",
+      "new_value": "Laptop Stand",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 505,
+      "column": "Unnamed: 4",
+      "old_value": " Ergonomic Chair ",
+      "new_value": "Ergonomic Chair",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 510,
+      "column": "Unnamed: 4",
+      "old_value": " Mechanical Keyboard ",
+      "new_value": "Mechanical Keyboard",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 511,
+      "column": "Unnamed: 4",
+      "old_value": " Bluetooth Speaker ",
+      "new_value": "Bluetooth Speaker",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 512,
+      "column": "Unnamed: 4",
+      "old_value": " Bluetooth Speaker ",
+      "new_value": "Bluetooth Speaker",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 515,
+      "column": "Unnamed: 4",
+      "old_value": " Webcam HD ",
+      "new_value": "Webcam HD",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 520,
+      "column": "Unnamed: 4",
+      "old_value": " Bluetooth Speaker ",
+      "new_value": "Bluetooth Speaker",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 523,
+      "column": "Unnamed: 4",
+      "old_value": " USB-C Hub ",
+      "new_value": "USB-C Hub",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 527,
+      "column": "Unnamed: 4",
+      "old_value": " Webcam HD ",
+      "new_value": "Webcam HD",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 528,
+      "column": "Unnamed: 4",
+      "old_value": " 27-inch Monitor ",
+      "new_value": "27-inch Monitor",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 530,
+      "column": "Unnamed: 4",
+      "old_value": " Wireless Mouse ",
+      "new_value": "Wireless Mouse",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 549,
+      "column": "Unnamed: 4",
+      "old_value": " Bluetooth Speaker ",
+      "new_value": "Bluetooth Speaker",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 553,
+      "column": "Unnamed: 4",
+      "old_value": " Noise Cancelling Headphones ",
+      "new_value": "Noise Cancelling Headphones",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 557,
+      "column": "Unnamed: 4",
+      "old_value": " Laptop Stand ",
+      "new_value": "Laptop Stand",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 562,
+      "column": "Unnamed: 4",
+      "old_value": " Bluetooth Speaker ",
+      "new_value": "Bluetooth Speaker",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 567,
+      "column": "Unnamed: 4",
+      "old_value": " Ergonomic Chair ",
+      "new_value": "Ergonomic Chair",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 568,
+      "column": "Unnamed: 4",
+      "old_value": " Webcam HD ",
+      "new_value": "Webcam HD",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 570,
+      "column": "Unnamed: 4",
+      "old_value": " Laptop Stand ",
+      "new_value": "Laptop Stand",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 574,
+      "column": "Unnamed: 4",
+      "old_value": " Desk Mat ",
+      "new_value": "Desk Mat",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 575,
+      "column": "Unnamed: 4",
+      "old_value": " USB-C Hub ",
+      "new_value": "USB-C Hub",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 576,
+      "column": "Unnamed: 4",
+      "old_value": " USB-C Hub ",
+      "new_value": "USB-C Hub",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 587,
+      "column": "Unnamed: 4",
+      "old_value": " Laptop Stand ",
+      "new_value": "Laptop Stand",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 602,
+      "column": "Unnamed: 4",
+      "old_value": " 27-inch Monitor ",
+      "new_value": "27-inch Monitor",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 603,
+      "column": "Unnamed: 4",
+      "old_value": " Mechanical Keyboard ",
+      "new_value": "Mechanical Keyboard",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 613,
+      "column": "Unnamed: 4",
+      "old_value": " 27-inch Monitor ",
+      "new_value": "27-inch Monitor",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 619,
+      "column": "Unnamed: 4",
+      "old_value": " Desk Mat ",
+      "new_value": "Desk Mat",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 625,
+      "column": "Unnamed: 4",
+      "old_value": " Desk Mat ",
+      "new_value": "Desk Mat",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 629,
+      "column": "Unnamed: 4",
+      "old_value": " Laptop Stand ",
+      "new_value": "Laptop Stand",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 630,
+      "column": "Unnamed: 4",
+      "old_value": " Mechanical Keyboard ",
+      "new_value": "Mechanical Keyboard",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 634,
+      "column": "Unnamed: 4",
+      "old_value": " Mechanical Keyboard ",
+      "new_value": "Mechanical Keyboard",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 655,
+      "column": "Unnamed: 4",
+      "old_value": " Bluetooth Speaker ",
+      "new_value": "Bluetooth Speaker",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 663,
+      "column": "Unnamed: 4",
+      "old_value": " Webcam HD ",
+      "new_value": "Webcam HD",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 677,
+      "column": "Unnamed: 4",
+      "old_value": " 27-inch Monitor ",
+      "new_value": "27-inch Monitor",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 690,
+      "column": "Unnamed: 4",
+      "old_value": " Ergonomic Chair ",
+      "new_value": "Ergonomic Chair",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 18,
+      "column": "Unnamed: 10",
+      "old_value": "  Latin America",
+      "new_value": "Latin America",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 43,
+      "column": "Unnamed: 10",
+      "old_value": "  Latin America",
+      "new_value": "Latin America",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 56,
+      "column": "Unnamed: 10",
+      "old_value": "  Asia-Pacific",
+      "new_value": "Asia-Pacific",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 64,
+      "column": "Unnamed: 10",
+      "old_value": "  North America",
+      "new_value": "North America",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 103,
+      "column": "Unnamed: 10",
+      "old_value": "  Asia-Pacific",
+      "new_value": "Asia-Pacific",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 152,
+      "column": "Unnamed: 10",
+      "old_value": "  Asia-Pacific",
+      "new_value": "Asia-Pacific",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 153,
+      "column": "Unnamed: 10",
+      "old_value": "  Europe",
+      "new_value": "Europe",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 156,
+      "column": "Unnamed: 10",
+      "old_value": "  North America",
+      "new_value": "North America",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 173,
+      "column": "Unnamed: 10",
+      "old_value": "  Latin America",
+      "new_value": "Latin America",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 174,
+      "column": "Unnamed: 10",
+      "old_value": "  Asia-Pacific",
+      "new_value": "Asia-Pacific",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 195,
+      "column": "Unnamed: 10",
+      "old_value": "  Asia-Pacific",
+      "new_value": "Asia-Pacific",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 203,
+      "column": "Unnamed: 10",
+      "old_value": "  Latin America",
+      "new_value": "Latin America",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 206,
+      "column": "Unnamed: 10",
+      "old_value": "  North America",
+      "new_value": "North America",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 228,
+      "column": "Unnamed: 10",
+      "old_value": "  Latin America",
+      "new_value": "Latin America",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 232,
+      "column": "Unnamed: 10",
+      "old_value": "  North America",
+      "new_value": "North America",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 233,
+      "column": "Unnamed: 10",
+      "old_value": "  North America",
+      "new_value": "North America",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 236,
+      "column": "Unnamed: 10",
+      "old_value": "  Asia-Pacific",
+      "new_value": "Asia-Pacific",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 258,
+      "column": "Unnamed: 10",
+      "old_value": "  Asia-Pacific",
+      "new_value": "Asia-Pacific",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 263,
+      "column": "Unnamed: 10",
+      "old_value": "  Asia-Pacific",
+      "new_value": "Asia-Pacific",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 265,
+      "column": "Unnamed: 10",
+      "old_value": "  Latin America",
+      "new_value": "Latin America",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 279,
+      "column": "Unnamed: 10",
+      "old_value": "  Europe",
+      "new_value": "Europe",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 314,
+      "column": "Unnamed: 10",
+      "old_value": "  Europe",
+      "new_value": "Europe",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 327,
+      "column": "Unnamed: 10",
+      "old_value": "  Europe",
+      "new_value": "Europe",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 330,
+      "column": "Unnamed: 10",
+      "old_value": "  Europe",
+      "new_value": "Europe",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 332,
+      "column": "Unnamed: 10",
+      "old_value": "  Europe",
+      "new_value": "Europe",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 336,
+      "column": "Unnamed: 10",
+      "old_value": "  Latin America",
+      "new_value": "Latin America",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 360,
+      "column": "Unnamed: 10",
+      "old_value": "  Latin America",
+      "new_value": "Latin America",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 399,
+      "column": "Unnamed: 10",
+      "old_value": "  Latin America",
+      "new_value": "Latin America",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 417,
+      "column": "Unnamed: 10",
+      "old_value": "  Asia-Pacific",
+      "new_value": "Asia-Pacific",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 422,
+      "column": "Unnamed: 10",
+      "old_value": "  Asia-Pacific",
+      "new_value": "Asia-Pacific",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 426,
+      "column": "Unnamed: 10",
+      "old_value": "  North America",
+      "new_value": "North America",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 494,
+      "column": "Unnamed: 10",
+      "old_value": "  Europe",
+      "new_value": "Europe",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 531,
+      "column": "Unnamed: 10",
+      "old_value": "  Europe",
+      "new_value": "Europe",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 597,
+      "column": "Unnamed: 10",
+      "old_value": "  Asia-Pacific",
+      "new_value": "Asia-Pacific",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 647,
+      "column": "Unnamed: 10",
+      "old_value": "  Asia-Pacific",
+      "new_value": "Asia-Pacific",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 653,
+      "column": "Unnamed: 10",
+      "old_value": "  Latin America",
+      "new_value": "Latin America",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 654,
+      "column": "Unnamed: 10",
+      "old_value": "  Latin America",
+      "new_value": "Latin America",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 655,
+      "column": "Unnamed: 10",
+      "old_value": "  Asia-Pacific",
+      "new_value": "Asia-Pacific",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 665,
+      "column": "Unnamed: 10",
+      "old_value": "  Latin America",
+      "new_value": "Latin America",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    },
+    {
+      "source_excel_row": 674,
+      "column": "Unnamed: 10",
+      "old_value": "  North America",
+      "new_value": "North America",
+      "change": "trim_whitespace_or_normalize_missing_marker"
+    }
+  ],
+  "dropped_rows": [
+    {
+      "source_excel_row": 3,
+      "reason": "fully_empty_row"
+    },
+    {
+      "source_excel_row": 125,
+      "reason": "fully_empty_row"
+    },
+    {
+      "source_excel_row": 416,
+      "reason": "fully_empty_row"
+    },
+    {
+      "source_excel_row": 135,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 77
+    },
+    {
+      "source_excel_row": 200,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 119
+    },
+    {
+      "source_excel_row": 235,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 20
+    },
+    {
+      "source_excel_row": 279,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 79
+    },
+    {
+      "source_excel_row": 301,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 276
+    },
+    {
+      "source_excel_row": 309,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 93
+    },
+    {
+      "source_excel_row": 350,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 258
+    },
+    {
+      "source_excel_row": 365,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 269
+    },
+    {
+      "source_excel_row": 372,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 191
+    },
+    {
+      "source_excel_row": 376,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 329
+    },
+    {
+      "source_excel_row": 406,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 113
+    },
+    {
+      "source_excel_row": 413,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 195
+    },
+    {
+      "source_excel_row": 421,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 296
+    },
+    {
+      "source_excel_row": 478,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 199
+    },
+    {
+      "source_excel_row": 489,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 121
+    },
+    {
+      "source_excel_row": 513,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 306
+    },
+    {
+      "source_excel_row": 526,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 214
+    },
+    {
+      "source_excel_row": 586,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 57
+    },
+    {
+      "source_excel_row": 610,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 380
+    },
+    {
+      "source_excel_row": 626,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 449
+    },
+    {
+      "source_excel_row": 641,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 47
+    },
+    {
+      "source_excel_row": 661,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 180
+    },
+    {
+      "source_excel_row": 669,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 293
+    },
+    {
+      "source_excel_row": 673,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 655
+    },
+    {
+      "source_excel_row": 678,
+      "reason": "duplicate_after_standardization",
+      "kept_source_excel_row": 45
+    }
+  ],
+  "validation": {
+    "remaining_missing_values": {
+      "Unnamed: 1": 23,
+      "Unnamed: 2": 51,
+      "Unnamed: 3": 124,
+      "Unnamed: 4": 1,
+      "Unnamed: 5": 33,
+      "Unnamed: 6": 23,
+      "Unnamed: 7": 32,
+      "Unnamed: 8": 99,
+      "Unnamed: 9": 3,
+      "Unnamed: 10": 59,
+      "Unnamed: 11": 38,
+      "Unnamed: 12": 152
+    },
+    "negative_values_in_numeric_sales_fields": {},
+    "iqr_outlier_review_flags": {},
+    "unparsed_values_retained_as_original": [
+      {
+        "column": "GLOBAL RETAIL SALES EXPORT - CONFIDENTIAL",
+        "type": "unparsed_numeric_values",
+        "count": 662,
+        "source_excel_rows": [
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          201,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          215,
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235,
+          236,
+          238,
+          239,
+          240,
+          241,
+          242,
+          243,
+          244,
+          245,
+          246,
+          247,
+          248,
+          249,
+          250,
+          251,
+          252,
+          253,
+          254,
+          255,
+          256,
+          257,
+          258,
+          259,
+          260,
+          261,
+          262,
+          263,
+          264,
+          265,
+          266,
+          267,
+          268,
+          269,
+          270,
+          271,
+          272,
+          273,
+          274,
+          275,
+          276,
+          277,
+          278,
+          279,
+          280,
+          282,
+          283,
+          284,
+          285,
+          286,
+          287,
+          288,
+          289,
+          290,
+          291,
+          292,
+          293,
+          294,
+          295,
+          296,
+          297,
+          298,
+          299,
+          300,
+          301,
+          302,
+          304,
+          305,
+          306,
+          307,
+          308,
+          309,
+          310,
+          312,
+          313,
+          314,
+          315,
+          316,
+          317,
+          318,
+          319,
+          320,
+          321,
+          322,
+          323,
+          324,
+          325,
+          326,
+          327,
+          328,
+          329,
+          330,
+          331,
+          332,
+          333,
+          334,
+          335,
+          336,
+          337,
+          338,
+          339,
+          340,
+          341,
+          342,
+          343,
+          344,
+          345,
+          346,
+          347,
+          348,
+          349,
+          350,
+          351,
+          353,
+          354,
+          355,
+          356,
+          357,
+          358,
+          359,
+          360,
+          361,
+          362,
+          363,
+          364,
+          365,
+          366,
+          368,
+          369,
+          370,
+          371,
+          372,
+          373,
+          375,
+          376,
+          377,
+          379,
+          380,
+          381,
+          382,
+          383,
+          384,
+          385,
+          386,
+          387,
+          388,
+          389,
+          390,
+          391,
+          392,
+          393,
+          394,
+          395,
+          396,
+          397,
+          398,
+          399,
+          400,
+          401,
+          402,
+          403,
+          404,
+          405,
+          406,
+          407,
+          409,
+          410,
+          411,
+          412,
+          413,
+          414,
+          416,
+          417,
+          419,
+          420,
+          421,
+          422,
+          424,
+          425,
+          426,
+          427,
+          428,
+          429,
+          430,
+          431,
+          432,
+          433,
+          434,
+          435,
+          436,
+          437,
+          438,
+          439,
+          440,
+          441,
+          442,
+          443,
+          444,
+          445,
+          446,
+          447,
+          448,
+          449,
+          450,
+          451,
+          452,
+          453,
+          454,
+          455,
+          456,
+          457,
+          458,
+          459,
+          460,
+          461,
+          462,
+          463,
+          464,
+          465,
+          466,
+          467,
+          468,
+          469,
+          470,
+          471,
+          472,
+          473,
+          474,
+          475,
+          476,
+          477,
+          478,
+          479,
+          481,
+          482,
+          483,
+          484,
+          485,
+          486,
+          487,
+          488,
+          489,
+          490,
+          492,
+          493,
+          494,
+          495,
+          496,
+          497,
+          498,
+          499,
+          500,
+          501,
+          502,
+          503,
+          504,
+          505,
+          506,
+          507,
+          508,
+          509,
+          510,
+          511,
+          512,
+          513,
+          514,
+          516,
+          517,
+          518,
+          519,
+          520,
+          521,
+          522,
+          523,
+          524,
+          525,
+          526,
+          527,
+          529,
+          530,
+          531,
+          532,
+          533,
+          534,
+          535,
+          536,
+          537,
+          538,
+          539,
+          540,
+          541,
+          542,
+          543,
+          544,
+          545,
+          546,
+          547,
+          548,
+          549,
+          550,
+          551,
+          552,
+          553,
+          554,
+          555,
+          556,
+          557,
+          558,
+          559,
+          560,
+          561,
+          562,
+          563,
+          564,
+          565,
+          566,
+          567,
+          568,
+          569,
+          570,
+          571,
+          572,
+          573,
+          574,
+          575,
+          576,
+          577,
+          578,
+          579,
+          580,
+          581,
+          582,
+          583,
+          584,
+          585,
+          586,
+          587,
+          589,
+          590,
+          591,
+          592,
+          593,
+          594,
+          595,
+          596,
+          597,
+          598,
+          599,
+          600,
+          601,
+          602,
+          603,
+          604,
+          605,
+          606,
+          607,
+          608,
+          609,
+          610,
+          611,
+          613,
+          614,
+          615,
+          616,
+          617,
+          618,
+          619,
+          620,
+          621,
+          622,
+          623,
+          624,
+          625,
+          626,
+          627,
+          629,
+          630,
+          631,
+          632,
+          633,
+          634,
+          635,
+          636,
+          637,
+          638,
+          639,
+          640,
+          641,
+          642,
+          644,
+          645,
+          646,
+          647,
+          648,
+          649,
+          650,
+          651,
+          652,
+          653,
+          654,
+          655,
+          656,
+          657,
+          658,
+          659,
+          660,
+          661,
+          662,
+          664,
+          665,
+          666,
+          667,
+          668,
+          669,
+          670,
+          672,
+          673,
+          674,
+          676,
+          677,
+          678,
+          679,
+          681,
+          682,
+          683,
+          684,
+          685,
+          686,
+          687,
+          688,
+          689,
+          690,
+          691,
+          692,
+          693
+        ]
+      }
+    ]
+  },
+  "clean_profile": {
+    "row_count": 662,
+    "column_count": 13,
+    "exact_duplicate_rows": 0,
+    "fully_empty_rows": 0,
+    "columns": {
+      "GLOBAL RETAIL SALES EXPORT - CONFIDENTIAL": {
+        "dtype": "object",
+        "missing_values": 0,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 652,
+        "python_value_types": {
+          "str": 662
+        },
+        "case_variants": {
+          "variant_groups": 0,
+          "affected_rows": 0,
+          "examples": []
+        },
+        "examples": [
+          "Generated: 2026-12-11 | Source: Legacy ERP v2.4 (Unverified)",
+          "Order_ID",
+          "ORD-10101",
+          "ORD-10211",
+          "ORD-10463",
+          "ORD-10049",
+          "ORD-10625",
+          "ORD-10319"
+        ],
+        "numeric_parse_failures": {
+          "count": 662,
+          "examples": [
+            {
+              "source_excel_row": 4,
+              "value": "Generated: 2026-12-11 | Source: Legacy ERP v2.4 (Unverified)"
+            },
+            {
+              "source_excel_row": 6,
+              "value": "Order_ID"
+            },
+            {
+              "source_excel_row": 7,
+              "value": "ORD-10101"
+            },
+            {
+              "source_excel_row": 8,
+              "value": "ORD-10211"
+            },
+            {
+              "source_excel_row": 9,
+              "value": "ORD-10463"
+            },
+            {
+              "source_excel_row": 10,
+              "value": "ORD-10049"
+            },
+            {
+              "source_excel_row": 11,
+              "value": "ORD-10625"
+            },
+            {
+              "source_excel_row": 12,
+              "value": "ORD-10319"
+            },
+            {
+              "source_excel_row": 13,
+              "value": "ORD-10004"
+            },
+            {
+              "source_excel_row": 14,
+              "value": "ORD-10031"
+            }
+          ]
+        }
+      },
+      "Unnamed: 1": {
+        "dtype": "object",
+        "missing_values": 23,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 489,
+        "python_value_types": {
+          "str": 639
+        },
+        "case_variants": {
+          "variant_groups": 0,
+          "affected_rows": 0,
+          "examples": []
+        },
+        "examples": [
+          "Order Date",
+          "2026-02-10",
+          "02/02/2026",
+          "2025-10-28",
+          "11/17/2025",
+          "2025-11-14",
+          "2025-09-21",
+          "04-Aug-2026"
+        ]
+      },
+      "Unnamed: 2": {
+        "dtype": "object",
+        "missing_values": 51,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 278,
+        "python_value_types": {
+          "str": 611
+        },
+        "case_variants": {
+          "variant_groups": 104,
+          "affected_rows": 506,
+          "examples": [
+            {
+              "spellings": {
+                "Laura Thomas": 5,
+                "laura thomas": 1
+              },
+              "rows": 6
+            },
+            {
+              "spellings": {
+                "Emily Harris": 5,
+                "emily harris": 1
+              },
+              "rows": 6
+            },
+            {
+              "spellings": {
+                "Emily Brown": 5,
+                "emily brown": 1,
+                "EMILY BROWN": 1
+              },
+              "rows": 7
+            },
+            {
+              "spellings": {
+                "JOHN HARRIS": 1,
+                "John Harris": 3
+              },
+              "rows": 4
+            },
+            {
+              "spellings": {
+                "jane white": 3,
+                "Jane White": 1
+              },
+              "rows": 4
+            },
+            {
+              "spellings": {
+                "michael wilson": 2,
+                "Michael Wilson": 3,
+                "MICHAEL WILSON": 1
+              },
+              "rows": 6
+            },
+            {
+              "spellings": {
+                "Jessica Smith": 5,
+                "JESSICA SMITH": 1
+              },
+              "rows": 6
+            },
+            {
+              "spellings": {
+                "EMILY JACKSON": 1,
+                "Emily Jackson": 6
+              },
+              "rows": 7
+            },
+            {
+              "spellings": {
+                "Mei Brown": 7,
+                "mei brown": 1
+              },
+              "rows": 8
+            },
+            {
+              "spellings": {
+                "Michael Taylor": 3,
+                "michael taylor": 1
+              },
+              "rows": 4
+            }
+          ]
+        },
+        "examples": [
+          "Customer Name",
+          "Laura Thomas",
+          "Carlos Garcia",
+          "Emily Harris",
+          "Emily Brown",
+          "JOHN HARRIS",
+          "jane white",
+          "Emily Wilson"
+        ]
+      },
+      "Unnamed: 3": {
+        "dtype": "object",
+        "missing_values": 124,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 181,
+        "python_value_types": {
+          "str": 538
+        },
+        "case_variants": {
+          "variant_groups": 0,
+          "affected_rows": 0,
+          "examples": []
+        },
+        "examples": [
+          "customer_email",
+          "laura.thomas@example.com",
+          "carlos.garcia@example.com",
+          "emily.harris@example.com",
+          "john.harris_at_example.com",
+          "jane.white@example.com",
+          "emily.wilson@example.com",
+          "michael.wilson_at_example.com"
+        ]
+      },
+      "Unnamed: 4": {
+        "dtype": "object",
+        "missing_values": 1,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 25,
+        "python_value_types": {
+          "str": 661
+        },
+        "case_variants": {
+          "variant_groups": 10,
+          "affected_rows": 626,
+          "examples": [
+            {
+              "spellings": {
+                "Bluetooth Speaker": 53,
+                "bluetooth speaker": 9
+              },
+              "rows": 62
+            },
+            {
+              "spellings": {
+                "Webcam HD": 62,
+                "webcam hd": 6
+              },
+              "rows": 68
+            },
+            {
+              "spellings": {
+                "Mechanical Keyboard": 61,
+                "mechanical keyboard": 8
+              },
+              "rows": 69
+            },
+            {
+              "spellings": {
+                "Desk Mat": 51,
+                "desk mat": 8
+              },
+              "rows": 59
+            },
+            {
+              "spellings": {
+                "Wireless Mouse": 49,
+                "wireless mouse": 10
+              },
+              "rows": 59
+            },
+            {
+              "spellings": {
+                "27-inch Monitor": 48,
+                "27-inch monitor": 5
+              },
+              "rows": 53
+            },
+            {
+              "spellings": {
+                "USB-C Hub": 57,
+                "usb-c hub": 8
+              },
+              "rows": 65
+            },
+            {
+              "spellings": {
+                "Noise Cancelling Headphones": 63,
+                "noise cancelling headphones": 8
+              },
+              "rows": 71
+            },
+            {
+              "spellings": {
+                "Laptop Stand": 55,
+                "laptop stand": 4
+              },
+              "rows": 59
+            },
+            {
+              "spellings": {
+                "Ergonomic Chair": 57,
+                "ergonomic chair": 4
+              },
+              "rows": 61
+            }
+          ]
+        },
+        "examples": [
+          "Product",
+          "Bluetooth Speaker",
+          "Webcam HD",
+          "Mechanical Keyboard",
+          "mechanical keyboard",
+          "Wireles Mouse",
+          "Desk Mat",
+          "Wireless Mouse"
+        ]
+      },
+      "Unnamed: 5": {
+        "dtype": "object",
+        "missing_values": 33,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 17,
+        "python_value_types": {
+          "str": 629
+        },
+        "case_variants": {
+          "variant_groups": 5,
+          "affected_rows": 616,
+          "examples": [
+            {
+              "spellings": {
+                "audio": 13,
+                "Audio": 96,
+                "AUDIO": 18
+              },
+              "rows": 127
+            },
+            {
+              "spellings": {
+                "ELECTRONICS": 50,
+                "Electronics": 176,
+                "electronics": 27
+              },
+              "rows": 253
+            },
+            {
+              "spellings": {
+                "Office Supplies": 42,
+                "OFFICE SUPPLIES": 12,
+                "office supplies": 2
+              },
+              "rows": 56
+            },
+            {
+              "spellings": {
+                "Accessories": 95,
+                "accessories": 11,
+                "ACCESSORIES": 15
+              },
+              "rows": 121
+            },
+            {
+              "spellings": {
+                "Furniture": 48,
+                "FURNITURE": 5,
+                "furniture": 6
+              },
+              "rows": 59
+            }
+          ]
+        },
+        "examples": [
+          "Category",
+          "audio",
+          "ELECTRONICS",
+          "Electronics",
+          "Office Supplies",
+          "Elec.",
+          "Accessories",
+          "Audio"
+        ]
+      },
+      "Unnamed: 6": {
+        "dtype": "object",
+        "missing_values": 23,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 33,
+        "python_value_types": {
+          "str": 25,
+          "int": 614
+        },
+        "case_variants": {
+          "variant_groups": 0,
+          "affected_rows": 0,
+          "examples": []
+        },
+        "examples": [
+          "Qty",
+          7,
+          14,
+          13,
+          9999,
+          0,
+          12,
+          5
+        ]
+      },
+      "Unnamed: 7": {
+        "dtype": "object",
+        "missing_values": 32,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 42,
+        "python_value_types": {
+          "str": 115,
+          "float": 264,
+          "int": 251
+        },
+        "case_variants": {
+          "variant_groups": 0,
+          "affected_rows": 0,
+          "examples": []
+        },
+        "examples": [
+          "Unit Price ($)",
+          "TBD",
+          59.99,
+          89.5,
+          29.99,
+          19.99,
+          "$320.00",
+          "$249.99"
+        ]
+      },
+      "Unnamed: 8": {
+        "dtype": "object",
+        "missing_values": 99,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 15,
+        "python_value_types": {
+          "str": 135,
+          "float": 283,
+          "int": 145
+        },
+        "case_variants": {
+          "variant_groups": 0,
+          "affected_rows": 0,
+          "examples": []
+        },
+        "examples": [
+          "Discount",
+          0.15,
+          0.05,
+          10,
+          0.2,
+          "5%",
+          15,
+          0
+        ]
+      },
+      "Unnamed: 9": {
+        "dtype": "object",
+        "missing_values": 3,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 313,
+        "python_value_types": {
+          "str": 45,
+          "int": 301,
+          "float": 313
+        },
+        "case_variants": {
+          "variant_groups": 0,
+          "affected_rows": 0,
+          "examples": []
+        },
+        "examples": [
+          "Total_Revenue",
+          0,
+          965.84,
+          1253,
+          1338.02,
+          344850.51,
+          239.88,
+          149.95
+        ]
+      },
+      "Unnamed: 10": {
+        "dtype": "object",
+        "missing_values": 59,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 12,
+        "python_value_types": {
+          "str": 603
+        },
+        "case_variants": {
+          "variant_groups": 4,
+          "affected_rows": 531,
+          "examples": [
+            {
+              "spellings": {
+                "Latin America": 121,
+                "latin america": 13
+              },
+              "rows": 134
+            },
+            {
+              "spellings": {
+                "Europe": 99,
+                "europe": 19
+              },
+              "rows": 118
+            },
+            {
+              "spellings": {
+                "Asia-Pacific": 124,
+                "asia-pacific": 13
+              },
+              "rows": 137
+            },
+            {
+              "spellings": {
+                "North America": 118,
+                "north america": 24
+              },
+              "rows": 142
+            }
+          ]
+        },
+        "examples": [
+          "Region",
+          "Latin America",
+          "Europe",
+          "Asia-Pacific",
+          "APAC",
+          "LATAM",
+          "europe",
+          "EU"
+        ]
+      },
+      "Unnamed: 11": {
+        "dtype": "object",
+        "missing_values": 38,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 16,
+        "python_value_types": {
+          "str": 624
+        },
+        "case_variants": {
+          "variant_groups": 4,
+          "affected_rows": 599,
+          "examples": [
+            {
+              "spellings": {
+                "Cancelled": 111,
+                "cancelled": 17,
+                "CANCELLED": 13
+              },
+              "rows": 141
+            },
+            {
+              "spellings": {
+                "COMPLETED": 29,
+                "completed": 21,
+                "Completed": 96
+              },
+              "rows": 146
+            },
+            {
+              "spellings": {
+                "Refunded": 110,
+                "REFUNDED": 33,
+                "refunded": 14
+              },
+              "rows": 157
+            },
+            {
+              "spellings": {
+                "Pending": 110,
+                "pending": 20,
+                "PENDING": 25
+              },
+              "rows": 155
+            }
+          ]
+        },
+        "examples": [
+          "Order Status",
+          "Cancelled",
+          "COMPLETED",
+          "completed",
+          "Refunded",
+          "Pending",
+          "pending",
+          "Complted"
+        ]
+      },
+      "Unnamed: 12": {
+        "dtype": "object",
+        "missing_values": 152,
+        "blank_or_missing_marker_strings": 0,
+        "whitespace_in_strings": 0,
+        "distinct_values": 13,
+        "python_value_types": {
+          "str": 510
+        },
+        "case_variants": {
+          "variant_groups": 0,
+          "affected_rows": 0,
+          "examples": []
+        },
+        "examples": [
+          "Sales_Rep",
+          "Diana Prince",
+          "Evan Wright",
+          "Alice Johnson",
+          "Fiona Gallagher",
+          "Davis, Charlie",
+          "Charlie Davis",
+          "Smith, Bob"
+        ]
+      }
+    }
+  }
+}
